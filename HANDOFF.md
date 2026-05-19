@@ -90,23 +90,24 @@ Use `tw explain --style cards` when you want branch cards instead of a table, bu
 Use `tw explain --map-depth 3` when the scenario needs a deeper visual map.
 Use the canonical audit template from `skills/twin24-workflow-audit/references/audit-rules.md` when you need to explain where one node actually breaks the pipeline.
 
-To run it as `tw`, add the repo `bin/` directory to `PATH`:
+To run it as `tw`, add the repo `bin/` directory to `PATH` (из корня репозитория):
 
 ```bash
-export PATH="/home/ser/projects/TWIN_AUDIT/bin:$PATH"
+export PATH="$PWD/bin:$PATH"
 tw help
 ```
 
 For automatic shell setup, source `scripts/tw-path.sh` from `~/.bashrc` or `~/.zshrc`:
 
 ```bash
-. /home/ser/projects/TWIN_AUDIT/scripts/tw-path.sh
+export TWIN_AUDIT_ROOT=/path/to/twin_audit
+. $TWIN_AUDIT_ROOT/scripts/tw-path.sh
 ```
 
 For Bash completion, source `scripts/tw-completion.sh` after the PATH snippet:
 
 ```bash
-. /home/ser/projects/TWIN_AUDIT/scripts/tw-completion.sh
+. /path/to/twin_audit/scripts/tw-completion.sh
 ```
 
 Or let the launcher add both lines to your active shell rc file:
