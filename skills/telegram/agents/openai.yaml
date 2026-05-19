@@ -1,0 +1,5 @@
+interface:
+  display_name: "Telegram Helper"
+  short_description: "Project-local helper for Telegram bot notifications used by Twin24 flows"
+  default_prompt: "Use the telegram skill to inspect, validate, and explain Telegram bot notifications in this project."
+

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Twin24 BPL Builder"
+  short_description: "Write and explain Twin24 BPL from user requirements"
+  default_prompt: "Use $twin24-bpl-builder to produce ready-to-use Twin24 BPL for this request. Ask for missing variables or target block details before guessing, then return final code, a brief explanation, and the relevant official Twin docs section."

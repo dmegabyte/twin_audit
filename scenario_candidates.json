@@ -1,0 +1,4860 @@
+[
+  {
+    "question_id": "7f4d5b56-c867-431b-930d-8793ae97f980",
+    "question": "Что-то пошло не так... Пожалуйста, задайте вопрос еще раз!",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Нет (***)"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "5e4b0534-3105-4c9f-a5f1-e8d7000d337b",
+    "question": "Да, отменить / Отменить другой заказ / Восстановить отмененный заказ / Главное меню / Нет (***)",
+    "branches": [
+      {
+        "condition": "Да, отменить",
+        "answer": "Заказ EO{order_number} отменен! Статус заказа тоже скоро изменится!",
+        "follow_up": null,
+        "terminal_id": "660e1fd9-bc87-48d0-bf7b-05bec2934e7a",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Отменить другой заказ",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Восстановить отмененный заказ",
+        "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+        "follow_up": null,
+        "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Нет (***)",
+        "answer": "Что-то пошло не так... Пожалуйста, задайте вопрос еще раз!",
+        "follow_up": {
+          "question": "Что-то пошло не так... Пожалуйста, задайте вопрос еще раз!",
+          "branches": [
+            {
+              "condition": "***",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет (***)"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "7f4d5b56-c867-431b-930d-8793ae97f980",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
+    "question": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+    "branches": [
+      {
+        "condition": "8.1 Отменить заказ",
+        "answer": "Вы уверены, что хотите отменить заказ EO{order_number}?",
+        "follow_up": null,
+        "terminal_id": "acecf65d-7139-48bb-88de-1306ae9caad0",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "8.2 Восстановить заказ",
+        "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+        "follow_up": null,
+        "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "3af405aa-dcac-45fc-a919-732ddf6d5b1d",
+    "question": "Проверьте текст запроса: «Клиент просит вернуть деньги. Причина: «{reason}» Комментарий: «{comment}»",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Назад",
+        "answer": "Для правильной обработки информации, пожалуйста, выберите категорию или кратко опишите причину для возврата денежных средств:",
+        "follow_up": {
+          "question": "Для правильной обработки информации, пожалуйста, выберите категорию или кратко опишите причину для возврата денежных средств:",
+          "branches": [
+            {
+              "condition": "Двойное списание",
+              "answer": "Ваше обращение передано в отдел бухгалтерии для предоставления возвратного чека и уточнения сроков возврата денежных средств. В ближайшее время ожидайте обратной связи!",
+              "follow_up": null,
+              "terminal_id": "33531352-a0b3-4e65-b5d9-5a9ef7fdcd75",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Некомлект",
+              "answer": "Ваше обращение передано в отдел бухгалтерии для предоставления возвратного чека и уточнения сроков возврата денежных средств. В ближайшее время ожидайте обратной связи!",
+              "follow_up": null,
+              "terminal_id": "33531352-a0b3-4e65-b5d9-5a9ef7fdcd75",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Жалоба на качество",
+              "answer": "Если товар, приобретенный в магазинах нашей сети, является бракованным/ненадлежащего качества, Вы можете его обменять или вернуть в течение 14 дней со дня покупки. Для урегулирования данной ситуации необходимо обратиться к управляющему магазина, в котором был куплен товар, с чеком и паспортом. При отсутствии чека необходимо сообщить сотрудникам магазина дату и время посещения магазина. Решение о возврате или обмене товара принимает руководитель магазина. Каждая ситуация рассматривается индивиду",
+              "follow_up": null,
+              "terminal_id": "70716afe-00bc-4a2a-a9c3-0ce1ba98d026",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "***",
+              "answer": "Проверьте текст запроса: «Клиент просит вернуть деньги. Причина: «{reason}» Комментарий: «{comment}»",
+              "follow_up": null,
+              "terminal_id": "3af405aa-dcac-45fc-a919-732ddf6d5b1d",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "7ef7b849-0091-40f5-8483-928abdf86506",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Отправить",
+        "answer": "Ваше обращение передано в отдел бухгалтерии для предоставления возвратного чека и уточнения сроков возврата денежных средств. В ближайшее время ожидайте обратной связи!",
+        "follow_up": null,
+        "terminal_id": "33531352-a0b3-4e65-b5d9-5a9ef7fdcd75",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "returns"
+  },
+  {
+    "question_id": "7ef7b849-0091-40f5-8483-928abdf86506",
+    "question": "Для правильной обработки информации, пожалуйста, выберите категорию или кратко опишите причину для возврата денежных средств:",
+    "branches": [
+      {
+        "condition": "Двойное списание",
+        "answer": "Ваше обращение передано в отдел бухгалтерии для предоставления возвратного чека и уточнения сроков возврата денежных средств. В ближайшее время ожидайте обратной связи!",
+        "follow_up": null,
+        "terminal_id": "33531352-a0b3-4e65-b5d9-5a9ef7fdcd75",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Некомлект",
+        "answer": "Ваше обращение передано в отдел бухгалтерии для предоставления возвратного чека и уточнения сроков возврата денежных средств. В ближайшее время ожидайте обратной связи!",
+        "follow_up": null,
+        "terminal_id": "33531352-a0b3-4e65-b5d9-5a9ef7fdcd75",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Жалоба на качество",
+        "answer": "Если товар, приобретенный в магазинах нашей сети, является бракованным/ненадлежащего качества, Вы можете его обменять или вернуть в течение 14 дней со дня покупки. Для урегулирования данной ситуации необходимо обратиться к управляющему магазина, в котором был куплен товар, с чеком и паспортом. При отсутствии чека необходимо сообщить сотрудникам магазина дату и время посещения магазина. Решение о возврате или обмене товара принимает руководитель магазина. Каждая ситуация рассматривается индивиду",
+        "follow_up": null,
+        "terminal_id": "70716afe-00bc-4a2a-a9c3-0ce1ba98d026",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Проверьте текст запроса: «Клиент просит вернуть деньги. Причина: «{reason}» Комментарий: «{comment}»",
+        "follow_up": {
+          "question": "Проверьте текст запроса: «Клиент просит вернуть деньги. Причина: «{reason}» Комментарий: «{comment}»",
+          "branches": [
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Назад",
+              "answer": "Для правильной обработки информации, пожалуйста, выберите категорию или кратко опишите причину для возврата денежных средств:",
+              "follow_up": null,
+              "terminal_id": "7ef7b849-0091-40f5-8483-928abdf86506",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Отправить",
+              "answer": "Ваше обращение передано в отдел бухгалтерии для предоставления возвратного чека и уточнения сроков возврата денежных средств. В ближайшее время ожидайте обратной связи!",
+              "follow_up": null,
+              "terminal_id": "33531352-a0b3-4e65-b5d9-5a9ef7fdcd75",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "3af405aa-dcac-45fc-a919-732ddf6d5b1d",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "returns"
+  },
+  {
+    "question_id": "31bfd560-3956-46a5-b9ca-b613ad42a8ea",
+    "question": "Ваш новый адрес для получения рассылки: {client_email} Все верно?",
+    "branches": [
+      {
+        "condition": "Да/Согласие",
+        "answer": "Заявка на подключение почты составлена! После подключения, Вы получите уведомление на электронный адрес: {client_email}",
+        "follow_up": null,
+        "terminal_id": "f23326b8-136a-45e9-b7cb-0dc45778e04c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Email"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Нет",
+        "answer": "Введите электронный адрес, который нужно подключить:",
+        "follow_up": {
+          "question": "Введите электронный адрес, который нужно подключить:",
+          "branches": [
+            {
+              "condition": "Email",
+              "answer": "Ваш новый адрес для получения рассылки: {client_email} Все верно?",
+              "follow_up": null,
+              "terminal_id": "31bfd560-3956-46a5-b9ca-b613ad42a8ea",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет",
+                "Другая почта"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "***",
+              "answer": "Введите электронный адрес, который нужно подключить:",
+              "follow_up": null,
+              "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет",
+                "Другая почта"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Назад",
+              "answer": "Нет/Отказ / Да/Согласие / Другая почта",
+              "follow_up": {
+                "question": "Нет/Отказ / Да/Согласие / Другая почта",
+                "branches": [
+                  {
+                    "condition": "Нет/Отказ",
+                    "answer": "Выберите категорию из списка или напишите свой вопрос:",
+                    "follow_up": null,
+                    "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [
+                      "Назад"
+                    ],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "***",
+                    "answer": "Любое намерение/Не распознано / Проверка номера",
+                    "follow_up": null,
+                    "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [
+                      "Назад"
+                    ],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Да/Согласие",
+                    "answer": "Заявка на подключение почты составлена! После подключения, Вы получите уведомление на электронный адрес: {client_email}",
+                    "follow_up": null,
+                    "terminal_id": "f23326b8-136a-45e9-b7cb-0dc45778e04c",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [
+                      "Назад"
+                    ],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Другая почта",
+                    "answer": "Введите электронный адрес, который нужно подключить:",
+                    "follow_up": null,
+                    "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [
+                      "Назад"
+                    ],
+                    "type": "scenario"
+                  }
+                ]
+              },
+              "terminal_id": "bc988c74-186e-4e4e-984e-a5c736d8b36f",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет",
+                "Другая почта"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Email"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+    "question": "Введите электронный адрес, который нужно подключить:",
+    "branches": [
+      {
+        "condition": "Email",
+        "answer": "Ваш новый адрес для получения рассылки: {client_email} Все верно?",
+        "follow_up": {
+          "question": "Ваш новый адрес для получения рассылки: {client_email} Все верно?",
+          "branches": [
+            {
+              "condition": "Да/Согласие",
+              "answer": "Заявка на подключение почты составлена! После подключения, Вы получите уведомление на электронный адрес: {client_email}",
+              "follow_up": null,
+              "terminal_id": "f23326b8-136a-45e9-b7cb-0dc45778e04c",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Email"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Нет",
+              "answer": "Введите электронный адрес, который нужно подключить:",
+              "follow_up": null,
+              "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Email"
+              ],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "31bfd560-3956-46a5-b9ca-b613ad42a8ea",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Нет",
+          "Другая почта"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Введите электронный адрес, который нужно подключить:",
+        "follow_up": null,
+        "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Нет",
+          "Другая почта"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Назад",
+        "answer": "Нет/Отказ / Да/Согласие / Другая почта",
+        "follow_up": {
+          "question": "Нет/Отказ / Да/Согласие / Другая почта",
+          "branches": [
+            {
+              "condition": "Нет/Отказ",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "***",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Да/Согласие",
+              "answer": "Заявка на подключение почты составлена! После подключения, Вы получите уведомление на электронный адрес: {client_email}",
+              "follow_up": null,
+              "terminal_id": "f23326b8-136a-45e9-b7cb-0dc45778e04c",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Другая почта",
+              "answer": "Введите электронный адрес, который нужно подключить:",
+              "follow_up": null,
+              "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Назад"
+              ],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "bc988c74-186e-4e4e-984e-a5c736d8b36f",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Нет",
+          "Другая почта"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "5576d3ba-95b5-43a8-b527-cd236ab62c99",
+    "question": "Уточните пожалуйста, где вы приобрели товар?",
+    "branches": [
+      {
+        "condition": "В магазине",
+        "answer": "Если товар, приобретенный в магазинах нашей сети, является бракованным/ненадлежащего качества, Вы можете его обменять или вернуть в течение 14 дней со дня покупки. Для урегулирования данной ситуации необходимо обратиться к управляющему магазина, в котором был куплен товар, с чеком и паспортом. При отсутствии чека необходимо сообщить сотрудникам магазина дату и время посещения магазина. Решение о возврате или обмене товара принимает руководитель магазина. Каждая ситуация рассматривается индивиду",
+        "follow_up": null,
+        "terminal_id": "70716afe-00bc-4a2a-a9c3-0ce1ba98d026",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Нет ID"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "на сайте",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Нет ID"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "7a70691c-c3e0-4afc-ac2b-71fb24c81eb8",
+    "question": "Уточните категорию:",
+    "branches": [
+      {
+        "condition": "Назад",
+        "answer": "Заказ не получен / Проблема с качеством / Проблема с комплектацией / Главное меню",
+        "follow_up": {
+          "question": "Заказ не получен / Проблема с качеством / Проблема с комплектацией / Главное меню",
+          "branches": [
+            {
+              "condition": "Заказ не получен",
+              "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+              "follow_up": {
+                "question": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+                "branches": [
+                  {
+                    "condition": "Дополнить информацию",
+                    "answer": "Записываю...",
+                    "follow_up": null,
+                    "terminal_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "По умолчанию",
+                    "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+                    "follow_up": null,
+                    "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Передать обращение",
+                    "answer": "Ваше обращение передано, ожидайте обратной связи, всего доброго",
+                    "follow_up": null,
+                    "terminal_id": "08059f6d-953b-4ce4-851f-41dbb110e683",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Назад",
+                "Выдан получателю"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Проблема с качеством",
+              "answer": "Если товар, приобретенный в магазинах нашей сети, является бракованным/ненадлежащего качества, Вы можете его обменять или вернуть в течение 14 дней со дня покупки. Для урегулирования данной ситуации необходимо обратиться к управляющему магазина, в котором был куплен товар, с чеком и паспортом. При отсутствии чека необходимо сообщить сотрудникам магазина дату и время посещения магазина. Решение о возврате или обмене товара принимает руководитель магазина. Каждая ситуация рассматривается индивиду",
+              "follow_up": null,
+              "terminal_id": "70716afe-00bc-4a2a-a9c3-0ce1ba98d026",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад",
+                "Выдан получателю"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Проблема с комплектацией",
+              "answer": "Уточните категорию:",
+              "follow_up": null,
+              "terminal_id": "7a70691c-c3e0-4afc-ac2b-71fb24c81eb8",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Назад",
+                "Выдан получателю"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "***",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Назад",
+                "Выдан получателю"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Назад",
+                "Выдан получателю"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "07273520-631d-4f35-9cb5-fa8d02d4cc22",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Проблема с комплектацией"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Не тот товар",
+        "answer": "При предоплате по заказам денежные средства не снимаются, а резервируются, т.е. остаются у Вас на счету, но не доступны для пользования. Разница между резервом и оплатой осталась на вашей карте. Уведомления о возврате банк не отправляет и не отображает как отдельную транзакцию (это не является пополнением счета). Необходимо проверять не историю в приложении, и не смс, а выписку по лицевому счету/счету, к которому привязана карта. В некоторый банках это называется «детализация по счету». В разных",
+        "follow_up": null,
+        "terminal_id": "6be6ad2a-6486-467e-80eb-bed64704eae2",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Проблема с комплектацией"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Не весь заказ",
+        "answer": "При предоплате по заказам денежные средства не снимаются, а резервируются, т.е. остаются у Вас на счету, но не доступны для пользования. Разница между резервом и оплатой осталась на вашей карте. Уведомления о возврате банк не отправляет и не отображает как отдельную транзакцию (это не является пополнением счета). Необходимо проверять не историю в приложении, и не смс, а выписку по лицевому счету/счету, к которому привязана карта. В некоторый банках это называется «детализация по счету». В разных",
+        "follow_up": null,
+        "terminal_id": "6be6ad2a-6486-467e-80eb-bed64704eae2",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Проблема с комплектацией"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Нет подарка",
+        "answer": "Нам очень жаль, что огорчили Вас! К сожалению, заказ не был укомплектован подарком, поскольку на момент сборки подарки по акции закончились на складе. Количество подарков ограничено",
+        "follow_up": null,
+        "terminal_id": "d51a51b5-ce13-4c6e-9cb9-23899b67d6b6",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Проблема с комплектацией"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": null,
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Проблема с комплектацией"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "74712452-ef94-40b6-bee9-a92206459e15",
+    "question": "Главное меню / Восстановить заказ / Возврат денег / я получил заказ",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Отменен"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Отменен"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Восстановить заказ",
+        "answer": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+        "follow_up": {
+          "question": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+          "branches": [
+            {
+              "condition": "8.1 Отменить заказ",
+              "answer": "Вы уверены, что хотите отменить заказ EO{order_number}?",
+              "follow_up": null,
+              "terminal_id": "acecf65d-7139-48bb-88de-1306ae9caad0",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "8.2 Восстановить заказ",
+              "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+              "follow_up": null,
+              "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Отменен"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Возврат денег",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Отменен"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "я получил заказ",
+        "answer": "К сожалению, заказ EO{order_number} был выдан некорректно, сотрудники его не просканировали при выдаче или произошел технический сбой. Для проведения дальнейшей проверки просьба уточнить дату и время получения заказа (примерно).",
+        "follow_up": {
+          "question": "К сожалению, заказ EO{order_number} был выдан некорректно, сотрудники его не просканировали при выдаче или произошел технический сбой. Для проведения дальнейшей проверки просьба уточнить дату и время получения заказа (примерно).",
+          "branches": [
+            {
+              "condition": "",
+              "answer": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+              "follow_up": {
+                "question": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+                "branches": [
+                  {
+                    "condition": "Приду в магазин ",
+                    "answer": "Ваше обращение зафиксировано, ожидайте обратной связи.",
+                    "follow_up": null,
+                    "terminal_id": "b180bcbe-592f-46af-a948-677e749127da",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Переведу деньги",
+                    "answer": "Ваше обращение зафиксировано, ожидайте обратной связи.",
+                    "follow_up": null,
+                    "terminal_id": "64225287-e60c-4d53-a711-fb61ecb919eb",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Главное меню",
+                    "answer": "Любое намерение/Не распознано / Проверка номера",
+                    "follow_up": null,
+                    "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "83061b45-cf4f-4ec5-9e39-bf70bc694161",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "я получил заказ"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "",
+              "answer": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+              "follow_up": null,
+              "terminal_id": "83061b45-cf4f-4ec5-9e39-bf70bc694161",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "я получил заказ"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "главное меню",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": null,
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "я получил заказ"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "44989eb9-8ce1-47d0-927e-9b663d636bf8",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Отменен"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "72be425c-f4fe-455e-b874-7a444ad9bee8",
+    "question": "Главное меню / Отмена заказа / Оплата прошла",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Ожидание оплаты"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Ожидание оплаты"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Отмена заказа",
+        "answer": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+        "follow_up": {
+          "question": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+          "branches": [
+            {
+              "condition": "8.1 Отменить заказ",
+              "answer": "Вы уверены, что хотите отменить заказ EO{order_number}?",
+              "follow_up": null,
+              "terminal_id": "acecf65d-7139-48bb-88de-1306ae9caad0",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "8.2 Восстановить заказ",
+              "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+              "follow_up": null,
+              "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Ожидание оплаты"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Оплата прошла",
+        "answer": "Давайте оформим заявку в технический отдел 🤔 Для обработки Вашего запроса необходимо подтверждение оплаты: электронный чек, выписка или другой документ, подтверждающий платеж.",
+        "follow_up": null,
+        "terminal_id": "d44c1536-c9a2-4aab-8336-b2e5e522539f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Ожидание оплаты"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "b8465084-deb7-4784-9101-a08aa6b6a548",
+    "question": "Главное меню / Изменить заказ / Другой человек / Отменить заказ / Срок хранения",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Ожидает получения"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Ожидает получения"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Изменить заказ",
+        "answer": ".",
+        "follow_up": null,
+        "terminal_id": "347aa01b-73d4-491f-9714-6e9e7476cf2f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Ожидает получения"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Другой человек",
+        "answer": ".",
+        "follow_up": null,
+        "terminal_id": "347aa01b-73d4-491f-9714-6e9e7476cf2f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Ожидает получения"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Отменить заказ",
+        "answer": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+        "follow_up": {
+          "question": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+          "branches": [
+            {
+              "condition": "8.1 Отменить заказ",
+              "answer": "Вы уверены, что хотите отменить заказ EO{order_number}?",
+              "follow_up": null,
+              "terminal_id": "acecf65d-7139-48bb-88de-1306ae9caad0",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "8.2 Восстановить заказ",
+              "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+              "follow_up": null,
+              "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Ожидает получения"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Срок хранения",
+        "answer": ".",
+        "follow_up": null,
+        "terminal_id": "347aa01b-73d4-491f-9714-6e9e7476cf2f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Ожидает получения"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "f2622d9b-ad73-4ccd-8e49-d7915595ffbf",
+    "question": "Главное меню / Отменить заказ / Изменить заказ / Другой человек",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "В пути"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "В пути"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Отменить заказ",
+        "answer": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+        "follow_up": {
+          "question": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+          "branches": [
+            {
+              "condition": "8.1 Отменить заказ",
+              "answer": "Вы уверены, что хотите отменить заказ EO{order_number}?",
+              "follow_up": null,
+              "terminal_id": "acecf65d-7139-48bb-88de-1306ae9caad0",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "8.2 Восстановить заказ",
+              "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+              "follow_up": null,
+              "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "В пути"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Изменить заказ",
+        "answer": ".",
+        "follow_up": null,
+        "terminal_id": "347aa01b-73d4-491f-9714-6e9e7476cf2f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "В пути"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Другой человек",
+        "answer": ".",
+        "follow_up": null,
+        "terminal_id": "347aa01b-73d4-491f-9714-6e9e7476cf2f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "В пути"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "07273520-631d-4f35-9cb5-fa8d02d4cc22",
+    "question": "Заказ не получен / Проблема с качеством / Проблема с комплектацией / Главное меню",
+    "branches": [
+      {
+        "condition": "Заказ не получен",
+        "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+        "follow_up": {
+          "question": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+          "branches": [
+            {
+              "condition": "Дополнить информацию",
+              "answer": "Записываю...",
+              "follow_up": {
+                "question": "Записываю...",
+                "branches": [
+                  {
+                    "condition": "По умолчанию",
+                    "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+                    "follow_up": null,
+                    "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [
+                      "Дополнить информацию"
+                    ],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "По умолчанию",
+              "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+              "follow_up": null,
+              "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Передать обращение",
+              "answer": "Ваше обращение передано, ожидайте обратной связи, всего доброго",
+              "follow_up": null,
+              "terminal_id": "08059f6d-953b-4ce4-851f-41dbb110e683",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Назад",
+          "Выдан получателю"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Проблема с качеством",
+        "answer": "Если товар, приобретенный в магазинах нашей сети, является бракованным/ненадлежащего качества, Вы можете его обменять или вернуть в течение 14 дней со дня покупки. Для урегулирования данной ситуации необходимо обратиться к управляющему магазина, в котором был куплен товар, с чеком и паспортом. При отсутствии чека необходимо сообщить сотрудникам магазина дату и время посещения магазина. Решение о возврате или обмене товара принимает руководитель магазина. Каждая ситуация рассматривается индивиду",
+        "follow_up": null,
+        "terminal_id": "70716afe-00bc-4a2a-a9c3-0ce1ba98d026",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад",
+          "Выдан получателю"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Проблема с комплектацией",
+        "answer": "Уточните категорию:",
+        "follow_up": {
+          "question": "Уточните категорию:",
+          "branches": [
+            {
+              "condition": "Назад",
+              "answer": "Заказ не получен / Проблема с качеством / Проблема с комплектацией / Главное меню",
+              "follow_up": null,
+              "terminal_id": "07273520-631d-4f35-9cb5-fa8d02d4cc22",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Проблема с комплектацией"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Не тот товар",
+              "answer": "При предоплате по заказам денежные средства не снимаются, а резервируются, т.е. остаются у Вас на счету, но не доступны для пользования. Разница между резервом и оплатой осталась на вашей карте. Уведомления о возврате банк не отправляет и не отображает как отдельную транзакцию (это не является пополнением счета). Необходимо проверять не историю в приложении, и не смс, а выписку по лицевому счету/счету, к которому привязана карта. В некоторый банках это называется «детализация по счету». В разных",
+              "follow_up": null,
+              "terminal_id": "6be6ad2a-6486-467e-80eb-bed64704eae2",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Проблема с комплектацией"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Не весь заказ",
+              "answer": "При предоплате по заказам денежные средства не снимаются, а резервируются, т.е. остаются у Вас на счету, но не доступны для пользования. Разница между резервом и оплатой осталась на вашей карте. Уведомления о возврате банк не отправляет и не отображает как отдельную транзакцию (это не является пополнением счета). Необходимо проверять не историю в приложении, и не смс, а выписку по лицевому счету/счету, к которому привязана карта. В некоторый банках это называется «детализация по счету». В разных",
+              "follow_up": null,
+              "terminal_id": "6be6ad2a-6486-467e-80eb-bed64704eae2",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Проблема с комплектацией"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Нет подарка",
+              "answer": "Нам очень жаль, что огорчили Вас! К сожалению, заказ не был укомплектован подарком, поскольку на момент сборки подарки по акции закончились на складе. Количество подарков ограничено",
+              "follow_up": null,
+              "terminal_id": "d51a51b5-ce13-4c6e-9cb9-23899b67d6b6",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Проблема с комплектацией"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "***",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Проблема с комплектацией"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "7a70691c-c3e0-4afc-ac2b-71fb24c81eb8",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Назад",
+          "Выдан получателю"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": null,
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Назад",
+          "Выдан получателю"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад",
+          "Выдан получателю"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "6480afcd-606d-4e81-9516-32e7825e5961",
+    "question": "Что-то пошло не так... Хотите продолжить оформление или выйти в главное меню?",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Продолжить",
+        "answer": "Отсутствуют контактные данные Укажите, пожалуйста, номер телефона или электронный адрес, чтобы мы могли с Вами связаться Для корректного отображения информации вводите контакты по одному!",
+        "follow_up": null,
+        "terminal_id": "41f93acb-4b6e-4a14-8a08-8634be467e1c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "ef61b343-d7e8-4ba4-881f-da5d791b0973",
+    "question": "Фото сертификата, где видно его номер, в формате .jpg или .png:",
+    "branches": [
+      {
+        "condition": "Фото",
+        "answer": "Заявка на возврат оформлена!",
+        "follow_up": null,
+        "terminal_id": "445fe302-24e8-4353-80b4-3cb000773532",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Все верно"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Назад",
+        "answer": "Проверьте данные: Реквизиты: {requisites} Номер карты: {card}",
+        "follow_up": null,
+        "terminal_id": "5b2d211a-7f28-4fb5-883b-ed8cd49faaf3",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Все верно"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Пропуск",
+        "answer": "Заявка на возврат оформлена!",
+        "follow_up": null,
+        "terminal_id": "445fe302-24e8-4353-80b4-3cb000773532",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Все верно"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "cards"
+  },
+  {
+    "question_id": "5ea96a50-0f3f-48d9-9eaa-44cad128acda",
+    "question": "Все верно / Изменить номер карты / Изменить реквизиты",
+    "branches": [
+      {
+        "condition": "Все верно",
+        "answer": "Фото сертификата, где видно его номер, в формате .jpg или .png:",
+        "follow_up": {
+          "question": "Фото сертификата, где видно его номер, в формате .jpg или .png:",
+          "branches": [
+            {
+              "condition": "Фото",
+              "answer": "Заявка на возврат оформлена!",
+              "follow_up": null,
+              "terminal_id": "445fe302-24e8-4353-80b4-3cb000773532",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Все верно"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Назад",
+              "answer": "Проверьте данные: Реквизиты: {requisites} Номер карты: {card}",
+              "follow_up": null,
+              "terminal_id": "5b2d211a-7f28-4fb5-883b-ed8cd49faaf3",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Все верно"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Пропуск",
+              "answer": "Заявка на возврат оформлена!",
+              "follow_up": null,
+              "terminal_id": "445fe302-24e8-4353-80b4-3cb000773532",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Все верно"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "ef61b343-d7e8-4ba4-881f-da5d791b0973",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Изменить номер карты",
+        "answer": "Номер карты (необязательно):",
+        "follow_up": null,
+        "terminal_id": "cb65847d-34d0-47a2-989c-e3dec2b6d677",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Изменить реквизиты",
+        "answer": "Реквизиты (расчетный счет, БИК, наименование банка и т.п.):",
+        "follow_up": null,
+        "terminal_id": "f8e64c38-7074-4dfe-9735-b768d2a70325",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "15e35e51-e87e-4af4-a1c7-29552d832888",
+    "question": "Карта / Нет/отказ",
+    "branches": [
+      {
+        "condition": "Карта",
+        "answer": "Проверьте данные: Реквизиты: {requisites} Номер карты: {card}",
+        "follow_up": null,
+        "terminal_id": "5b2d211a-7f28-4fb5-883b-ed8cd49faaf3",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Нет/отказ",
+        "answer": "Проверьте данные: Реквизиты: {requisites} Номер карты: {card}",
+        "follow_up": null,
+        "terminal_id": "5b2d211a-7f28-4fb5-883b-ed8cd49faaf3",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "cards"
+  },
+  {
+    "question_id": "a2f25b48-f525-4db7-ab1e-c16b87af9ed3",
+    "question": "Реквизиты",
+    "branches": [
+      {
+        "condition": "Реквизиты",
+        "answer": "Номер карты (необязательно):",
+        "follow_up": null,
+        "terminal_id": "cb65847d-34d0-47a2-989c-e3dec2b6d677",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "7309f0e5-17ce-433c-b637-7bc0c443ef29",
+    "question": "Как получить карту / Как активировать / Не срабатывает скидка / Главное меню",
+    "branches": [
+      {
+        "condition": "Как получить карту",
+        "answer": "Для получения карты есть два варианта: Зарегистрироваться на сайте/в приложении (виртуальная карта); При покупке в розничном магазине сказать сотрудникам, что хотите получить карту.",
+        "follow_up": null,
+        "terminal_id": "df7af904-d2b2-40c8-958e-4b201c03a48f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Как активировать",
+        "answer": "Для активации карты, позвоните нам на горячую линию: 8-800-707-47-47 с 9.00 до 21.00 (звонок бесплатный)",
+        "follow_up": null,
+        "terminal_id": "68a06a0b-923a-4660-be9e-ffcd5549a36c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Не срабатывает скидка",
+        "answer": "Скидка НЕ суммируется с другими скидками сети, кроме утренней скидки 5% с 09.00 до 12.00. Проверьте, возможно у Вас есть акционные товары в корзине. Подробности можно посмотреть здесь: podrygka.ru/actions",
+        "follow_up": null,
+        "terminal_id": "44d91cdd-4571-4de4-bc76-4dac6f823efa",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "cards"
+  },
+  {
+    "question_id": "1b138418-142a-4036-ac06-0bf4a32e40f6",
+    "question": "Выберите пункт",
+    "branches": [
+      {
+        "condition": "Не сработала скидка",
+        "answer": "Скидка действует автоматически на любой НЕакционный товар (исключение: товары брендов Catrice, Эссенс и Gillette), а не на итоговую сумму заказа. Проверьте, возможно у Вас в корзине есть акционные товары или товары брендов Catrice, Эссенс и Gillette",
+        "follow_up": null,
+        "terminal_id": "d0a0793f-e4e7-4e98-b260-a72aa70b8056",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Скидка 30%"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Не могу найти промокод на скидку 30",
+        "answer": "Для просмотра промокода Вам нужно зайти в раздел «Мой профиль» — «Мои промокоды», нажать на кнопку «Получить» — 30% на заказ в приложении. Для оформления заказа со скидкой промокод необходимо скопировать и вставить в специальное поле",
+        "follow_up": null,
+        "terminal_id": "d8a7d824-af06-4754-a758-612476ecbed8",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Скидка 30%"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Выберите пункт",
+        "follow_up": null,
+        "terminal_id": "1b138418-142a-4036-ac06-0bf4a32e40f6",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Скидка 30%"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "8791cfeb-882a-40c8-a44f-b04f54f6284c",
+    "question": "Выберите интересующую Вас акцию:",
+    "branches": [
+      {
+        "condition": "Скидка 15%",
+        "answer": "Ознакомиться с условиями скидки можно на сайте: https://www.podrygka.ru/actions/",
+        "follow_up": null,
+        "terminal_id": "656e6431-96d8-4dd4-9127-30767fdce7ce",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Скидка 30%",
+        "answer": "Выберите пункт",
+        "follow_up": {
+          "question": "Выберите пункт",
+          "branches": [
+            {
+              "condition": "Не сработала скидка",
+              "answer": "Скидка действует автоматически на любой НЕакционный товар (исключение: товары брендов Catrice, Эссенс и Gillette), а не на итоговую сумму заказа. Проверьте, возможно у Вас в корзине есть акционные товары или товары брендов Catrice, Эссенс и Gillette",
+              "follow_up": null,
+              "terminal_id": "d0a0793f-e4e7-4e98-b260-a72aa70b8056",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Скидка 30%"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Не могу найти промокод на скидку 30",
+              "answer": "Для просмотра промокода Вам нужно зайти в раздел «Мой профиль» — «Мои промокоды», нажать на кнопку «Получить» — 30% на заказ в приложении. Для оформления заказа со скидкой промокод необходимо скопировать и вставить в специальное поле",
+              "follow_up": null,
+              "terminal_id": "d8a7d824-af06-4754-a758-612476ecbed8",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Скидка 30%"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "***",
+              "answer": "Выберите пункт",
+              "follow_up": null,
+              "terminal_id": "1b138418-142a-4036-ac06-0bf4a32e40f6",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Скидка 30%"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "1b138418-142a-4036-ac06-0bf4a32e40f6",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Другие скидки",
+        "answer": "С правилами программы лояльности можно ознакомиться по ссылке: https://www.podrygka.ru/actions/",
+        "follow_up": null,
+        "terminal_id": "b4939539-69be-43bf-ab7c-331f753cc8f5",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "promotions"
+  },
+  {
+    "question_id": "108f0320-d206-427a-895a-488dc91c500d",
+    "question": "Изменить номер / Изменить почту / Отправить заявку",
+    "branches": [
+      {
+        "condition": "Изменить номер",
+        "answer": "Укажите номер телефона в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "585c6623-d5b6-4ede-bc8e-0a2ac4f114bd",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Изменить почту",
+        "answer": "Укажите электронную почту, которую указали при оформлении покупки сертификата",
+        "follow_up": null,
+        "terminal_id": "1b7b6d30-0831-449c-9947-28a09e45e56a",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Отправить заявку",
+        "answer": "Отлично! Направляю запрос в соответствующий отдел, чтобы Вам продублировали сертификат на почту, указанную при оформлении. Пожалуйста, ожидайте!",
+        "follow_up": null,
+        "terminal_id": "60ddb8b7-ab58-4fd1-a2e1-6f087ed8ae49",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "d434a1b1-03be-47cd-a5f2-b926a0d8419a",
+    "question": "Телефон",
+    "branches": [
+      {
+        "condition": "Телефон",
+        "answer": "Адрес электронной почты: {client_email} Номер телефона: {client_phone}",
+        "follow_up": null,
+        "terminal_id": "507715f3-7e55-47f1-b960-6f7ca3e57e4f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Укажите номер телефона в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "585c6623-d5b6-4ede-bc8e-0a2ac4f114bd",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "ec4b8179-d7c0-482a-aa75-89d7620b6838",
+    "question": "Почта",
+    "branches": [
+      {
+        "condition": "Почта",
+        "answer": "Укажите номер телефона в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "585c6623-d5b6-4ede-bc8e-0a2ac4f114bd",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Укажите электронную почту, которую указали при оформлении покупки сертификата",
+        "follow_up": null,
+        "terminal_id": "1b7b6d30-0831-449c-9947-28a09e45e56a",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "1884a85d-9a38-4fae-90d5-02a3237b2392",
+    "question": "Уточните: какой способ оплаты сертификатом Вас интересует?",
+    "branches": [
+      {
+        "condition": "Оплатить одним сертификатом",
+        "answer": "Оплата Подарочным сертификатом возможна только в магазине и на те заказы, которые собираются в магазине. При других вариантах получения заказа оплата Подарочным сертификатом невозможна. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+        "follow_up": null,
+        "terminal_id": "fcc87bba-d246-46e0-ba2b-c245703bc650",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Оплатить несколькими сертификатами",
+        "answer": "Вы можете оплатить одну покупку несколькими сертификатами. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+        "follow_up": null,
+        "terminal_id": "a41ac248-7750-4bc3-b031-1f373b7d18a0",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Оплатить онлайн",
+        "answer": "Оплата Подарочным сертификатом возможна на те заказы, которые собираются в магазине (можно выбрать оплату при получении при оформлении заказа). При других вариантах получения заказа оплата Подарочным сертификатом невозможна. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+        "follow_up": null,
+        "terminal_id": "84d34a2e-f272-4cd2-baa2-483ebc884dcf",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "cards"
+  },
+  {
+    "question_id": "4fcd1259-e41e-49c4-9ec2-f079eb412b6f",
+    "question": "18.1 Проблемы с акцией 1+1 / 18.2 Отсутствует подарок при получении",
+    "branches": [
+      {
+        "condition": "18.1 Проблемы с акцией 1+1",
+        "answer": "По условиям акций категории «1+1=3» необходимо выбрать три любых продукта из товаров, участвующих в акции в интернет-магазине, в мобильном приложении или в розничном магазине Подружка. Один из трех товаров по [[i]]наиболее низкой или равной цене покупатель получает бесплатно. На остальные два товара не действуют скидки по другим акциям и дисконтной карте. Продукция со скидкой в акции не участвует",
+        "follow_up": null,
+        "terminal_id": "572e7096-c296-447b-ad84-9e48c583b884",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "18.2 Отсутствует подарок при получении",
+        "answer": "Нам очень жаль, что огорчили Вас! К сожалению, заказ не был укомплектован подарком, поскольку на момент сборки подарки по акции закончились на складе. Количество подарков ограничено",
+        "follow_up": null,
+        "terminal_id": "1015bd3e-229a-440d-9cd3-53270b2ada15",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "promotions"
+  },
+  {
+    "question_id": "36b42bd3-3e10-474a-bec9-7ccb12b6f2bd",
+    "question": "Изменить номер / Изменить имя / Отправить заявку / Отменить",
+    "branches": [
+      {
+        "condition": "Изменить номер",
+        "answer": "Введите номер телефона нового получателя в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "e3ba7f43-45c6-4d69-b6cc-8b7827213ea4",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Изменить имя",
+        "answer": "Введите имя нового получателя",
+        "follow_up": null,
+        "terminal_id": "56d9cdab-de4c-4a73-8939-1659d7934bf0",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Отправить заявку",
+        "answer": "Заявка по Вашему вопросу оформлена, ожидайте обратной связи!",
+        "follow_up": null,
+        "terminal_id": "af5b0840-da89-427e-831b-9f90f701a5a4",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Отменить",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "4cc32dd7-e47d-4965-bf47-9ccb271acfff",
+    "question": "Имя",
+    "branches": [
+      {
+        "condition": "Имя",
+        "answer": "Номер телефона: {client_phone} Имя получателя: {client_name}",
+        "follow_up": null,
+        "terminal_id": "56ef4a4f-a10a-48f4-b3bd-4260b52180c1",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Введите имя нового получателя",
+        "follow_up": null,
+        "terminal_id": "56d9cdab-de4c-4a73-8939-1659d7934bf0",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "81d06bc4-fcb2-4f07-a351-7e7248a147e8",
+    "question": "Номер телефона / Отменить",
+    "branches": [
+      {
+        "condition": "Номер телефона",
+        "answer": "Введите имя нового получателя",
+        "follow_up": null,
+        "terminal_id": "56d9cdab-de4c-4a73-8939-1659d7934bf0",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Введите номер телефона нового получателя в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "e3ba7f43-45c6-4d69-b6cc-8b7827213ea4",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Отменить",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+    "question": "Любое намерение/Не распознано / Проверка номера",
+    "branches": [
+      {
+        "condition": "Любое намерение/Не распознано",
+        "answer": "Блок2: {lastError}",
+        "follow_up": null,
+        "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Проверка номера",
+        "answer": "Блок2: {lastError}",
+        "follow_up": null,
+        "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "3ae601a6-1c2d-44b2-8d83-c58ba71cfdc8",
+    "question": "Уточните Ваш контактный номер телефона в формате 8xxxxxxxxxx",
+    "branches": [
+      {
+        "condition": "Назад",
+        "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+        "follow_up": null,
+        "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Нет номера"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Нет номера"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "По умолчанию",
+        "answer": "Уточните Ваш контактный номер телефона в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "3ae601a6-1c2d-44b2-8d83-c58ba71cfdc8",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Нет номера"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Номер телефона",
+        "answer": "Заявка в технический отдел оформлена!",
+        "follow_up": null,
+        "terminal_id": "d248cdd3-d19c-4b0e-b14b-d6e21d7e77be",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Нет номера"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "7bed930a-4a7a-4ef5-b211-23498c81a77e",
+    "question": "По умолчанию / Отмена",
+    "branches": [
+      {
+        "condition": "По умолчанию",
+        "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+        "follow_up": null,
+        "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Отмена",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "76e1383d-db2a-4553-b278-6d9be5af45ec",
+    "question": "Пришлите прямо в этот чат файл в формате .jpg или .png",
+    "branches": [
+      {
+        "condition": "Изображение ***",
+        "answer": "Заявка в технический отдел оформлена!",
+        "follow_up": null,
+        "terminal_id": "d248cdd3-d19c-4b0e-b14b-d6e21d7e77be",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Добавить изображение"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Добавить изображение"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Назад",
+        "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+        "follow_up": null,
+        "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Добавить изображение"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "b4e85155-dac3-4655-9448-46cbdf3356ac",
+    "question": "Записываю...",
+    "branches": [
+      {
+        "condition": "По умолчанию",
+        "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+        "follow_up": null,
+        "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Дополнить информацию"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "a2dddc17-eea7-408a-b45c-cd856c9ddd3e",
+    "question": "Дополнить информацию / Добавить изображение / Передать заявку / Главное меню / Изображение (***)",
+    "branches": [
+      {
+        "condition": "Дополнить информацию",
+        "answer": "Записываю...",
+        "follow_up": {
+          "question": "Записываю...",
+          "branches": [
+            {
+              "condition": "По умолчанию",
+              "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+              "follow_up": null,
+              "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Дополнить информацию"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "b4e85155-dac3-4655-9448-46cbdf3356ac",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Добавить изображение",
+        "answer": "Пришлите прямо в этот чат файл в формате .jpg или .png",
+        "follow_up": {
+          "question": "Пришлите прямо в этот чат файл в формате .jpg или .png",
+          "branches": [
+            {
+              "condition": "Изображение ***",
+              "answer": "Заявка в технический отдел оформлена!",
+              "follow_up": null,
+              "terminal_id": "d248cdd3-d19c-4b0e-b14b-d6e21d7e77be",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Добавить изображение"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Добавить изображение"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Назад",
+              "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+              "follow_up": null,
+              "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Добавить изображение"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "76e1383d-db2a-4553-b278-6d9be5af45ec",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Передать заявку",
+        "answer": "Заявка в технический отдел оформлена!",
+        "follow_up": null,
+        "terminal_id": "d248cdd3-d19c-4b0e-b14b-d6e21d7e77be",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Изображение (***)",
+        "answer": "Заявка в технический отдел оформлена!",
+        "follow_up": null,
+        "terminal_id": "d248cdd3-d19c-4b0e-b14b-d6e21d7e77be",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "bc988c74-186e-4e4e-984e-a5c736d8b36f",
+    "question": "Нет/Отказ / Да/Согласие / Другая почта",
+    "branches": [
+      {
+        "condition": "Нет/Отказ",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Да/Согласие",
+        "answer": "Заявка на подключение почты составлена! После подключения, Вы получите уведомление на электронный адрес: {client_email}",
+        "follow_up": null,
+        "terminal_id": "f23326b8-136a-45e9-b7cb-0dc45778e04c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Другая почта",
+        "answer": "Введите электронный адрес, который нужно подключить:",
+        "follow_up": {
+          "question": "Введите электронный адрес, который нужно подключить:",
+          "branches": [
+            {
+              "condition": "Email",
+              "answer": "Ваш новый адрес для получения рассылки: {client_email} Все верно?",
+              "follow_up": {
+                "question": "Ваш новый адрес для получения рассылки: {client_email} Все верно?",
+                "branches": [
+                  {
+                    "condition": "Да/Согласие",
+                    "answer": "Заявка на подключение почты составлена! После подключения, Вы получите уведомление на электронный адрес: {client_email}",
+                    "follow_up": null,
+                    "terminal_id": "f23326b8-136a-45e9-b7cb-0dc45778e04c",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [
+                      "Email"
+                    ],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Нет",
+                    "answer": "Введите электронный адрес, который нужно подключить:",
+                    "follow_up": null,
+                    "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [
+                      "Email"
+                    ],
+                    "type": "scenario"
+                  }
+                ]
+              },
+              "terminal_id": "31bfd560-3956-46a5-b9ca-b613ad42a8ea",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет",
+                "Другая почта"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "***",
+              "answer": "Введите электронный адрес, который нужно подключить:",
+              "follow_up": null,
+              "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет",
+                "Другая почта"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Назад",
+              "answer": "Нет/Отказ / Да/Согласие / Другая почта",
+              "follow_up": null,
+              "terminal_id": "bc988c74-186e-4e4e-984e-a5c736d8b36f",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет",
+                "Другая почта"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "e9e31e3e-6ef2-4594-ba54-f99a868c8eca",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Назад"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
+    "question": "Записываю...",
+    "branches": [
+      {
+        "condition": "По умолчанию",
+        "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+        "follow_up": {
+          "question": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+          "branches": [
+            {
+              "condition": "Дополнить информацию",
+              "answer": "Записываю...",
+              "follow_up": null,
+              "terminal_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "По умолчанию",
+              "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+              "follow_up": null,
+              "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Передать обращение",
+              "answer": "Ваше обращение передано, ожидайте обратной связи, всего доброго",
+              "follow_up": null,
+              "terminal_id": "08059f6d-953b-4ce4-851f-41dbb110e683",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Дополнить информацию"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+    "question": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+    "branches": [
+      {
+        "condition": "Дополнить информацию",
+        "answer": "Записываю...",
+        "follow_up": {
+          "question": "Записываю...",
+          "branches": [
+            {
+              "condition": "По умолчанию",
+              "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+              "follow_up": null,
+              "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Дополнить информацию"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "По умолчанию",
+        "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+        "follow_up": null,
+        "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Передать обращение",
+        "answer": "Ваше обращение передано, ожидайте обратной связи, всего доброго",
+        "follow_up": null,
+        "terminal_id": "08059f6d-953b-4ce4-851f-41dbb110e683",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "0b8bae53-476a-422b-bb61-93f18762b4d1",
+    "question": "Укажите контактный телефон, который привязан к аккаунту, в формате 8xxxxxxxxxx",
+    "branches": [
+      {
+        "condition": "Номер телефона",
+        "answer": "Заявка на удаление оформлена! Профиль будет удален в ближайшее время",
+        "follow_up": null,
+        "terminal_id": "b9fdd35f-6b8f-428b-9a31-e5ed7e231147",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Да"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Укажите контактный телефон, который привязан к аккаунту, в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "0b8bae53-476a-422b-bb61-93f18762b4d1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Да"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "58d111b6-3ff8-4698-8568-90d6bae3d7bb",
+    "question": "Прошу прощения! Повторите, пожалуйста, вопрос",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Нет"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "915fb0d7-8b30-418a-9911-772c35e581ad",
+    "question": "Верно понимаю: Вы хотите удалить свой профиль?",
+    "branches": [
+      {
+        "condition": "Нет",
+        "answer": "Прошу прощения! Повторите, пожалуйста, вопрос",
+        "follow_up": {
+          "question": "Прошу прощения! Повторите, пожалуйста, вопрос",
+          "branches": [
+            {
+              "condition": "***",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Нет"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "58d111b6-3ff8-4698-8568-90d6bae3d7bb",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "***",
+        "answer": "Верно понимаю: Вы хотите удалить свой профиль?",
+        "follow_up": null,
+        "terminal_id": "915fb0d7-8b30-418a-9911-772c35e581ad",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Да",
+        "answer": "Укажите контактный телефон, который привязан к аккаунту, в формате 8xxxxxxxxxx",
+        "follow_up": {
+          "question": "Укажите контактный телефон, который привязан к аккаунту, в формате 8xxxxxxxxxx",
+          "branches": [
+            {
+              "condition": "Номер телефона",
+              "answer": "Заявка на удаление оформлена! Профиль будет удален в ближайшее время",
+              "follow_up": null,
+              "terminal_id": "b9fdd35f-6b8f-428b-9a31-e5ed7e231147",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Да"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "***",
+              "answer": "Укажите контактный телефон, который привязан к аккаунту, в формате 8xxxxxxxxxx",
+              "follow_up": null,
+              "terminal_id": "0b8bae53-476a-422b-bb61-93f18762b4d1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Да"
+              ],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0b8bae53-476a-422b-bb61-93f18762b4d1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "9b322b33-87bf-4722-a80d-2756823a86c8",
+    "question": "Главное меню",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "Для возврата средств прошу предоставить банковские реквизиты. Посмотреть их можно в мобильном банке в информации о карте. Вводите по порядку:",
+        "follow_up": null,
+        "terminal_id": "4cc01ec1-3030-467f-bc13-9a88a24585a7",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "Уточните: какой способ оплаты сертификатом Вас интересует?",
+        "follow_up": {
+          "question": "Уточните: какой способ оплаты сертификатом Вас интересует?",
+          "branches": [
+            {
+              "condition": "Оплатить одним сертификатом",
+              "answer": "Оплата Подарочным сертификатом возможна только в магазине и на те заказы, которые собираются в магазине. При других вариантах получения заказа оплата Подарочным сертификатом невозможна. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+              "follow_up": null,
+              "terminal_id": "fcc87bba-d246-46e0-ba2b-c245703bc650",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "Оплатить несколькими сертификатами",
+              "answer": "Вы можете оплатить одну покупку несколькими сертификатами. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+              "follow_up": null,
+              "terminal_id": "a41ac248-7750-4bc3-b031-1f373b7d18a0",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "Оплатить онлайн",
+              "answer": "Оплата Подарочным сертификатом возможна на те заказы, которые собираются в магазине (можно выбрать оплату при получении при оформлении заказа). При других вариантах получения заказа оплата Подарочным сертификатом невозможна. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+              "follow_up": null,
+              "terminal_id": "84d34a2e-f272-4cd2-baa2-483ebc884dcf",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "1884a85d-9a38-4fae-90d5-02a3237b2392",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Ознакомиться с вариантами подарочных сертификатов, их номиналом и их приобрести, можно на нашем сайте 🤗: https://www.podrygka.ru/electronic_gift/",
+        "follow_up": null,
+        "terminal_id": "56afc9e1-8739-4999-819d-053e07d4f8bb",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "",
+        "answer": "Ознакомиться с вариантами подарочных сертификатов, их номиналом и их приобрести, можно на нашем сайте 🤗: https://www.podrygka.ru/electronic_gift/",
+        "follow_up": null,
+        "terminal_id": "56afc9e1-8739-4999-819d-053e07d4f8bb",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "Срок окончания сертификата {sert_number} {sert_date}",
+        "follow_up": null,
+        "terminal_id": "e761462c-9709-44cd-99fd-e62dfee25f70",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "1e0e4a19-f33b-4a69-b535-855dd29d496f",
+    "question": "Укажите ваш контактный телефон в формате 8xxxxxxxxxx",
+    "branches": [
+      {
+        "condition": "Номер телефона",
+        "answer": "Заявка на отключение создана. Номер будет отключен от SMS уведомлений.",
+        "follow_up": null,
+        "terminal_id": "d13027b0-7854-4ed9-bae9-e054672175fa",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Да"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "c082c53f-4035-49e8-9f8f-074a48dfaf44",
+    "question": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+        "follow_up": null,
+        "terminal_id": "c082c53f-4035-49e8-9f8f-074a48dfaf44",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Другой"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Номер телефона",
+        "answer": "Заявка на отключение создана. Номер будет отключен от SMS уведомлений.",
+        "follow_up": null,
+        "terminal_id": "d13027b0-7854-4ed9-bae9-e054672175fa",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Другой"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "d6e4ae80-d19b-44d8-89a5-372fdd9461bd",
+    "question": "Желаете отключить на номере который привязан к аккаунту Telegram?",
+    "branches": [
+      {
+        "condition": "Другой",
+        "answer": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+        "follow_up": {
+          "question": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+          "branches": [
+            {
+              "condition": "",
+              "answer": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+              "follow_up": null,
+              "terminal_id": "c082c53f-4035-49e8-9f8f-074a48dfaf44",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Другой"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "Номер телефона",
+              "answer": "Заявка на отключение создана. Номер будет отключен от SMS уведомлений.",
+              "follow_up": null,
+              "terminal_id": "d13027b0-7854-4ed9-bae9-e054672175fa",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Другой"
+              ],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "c082c53f-4035-49e8-9f8f-074a48dfaf44",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "TELEGRAM"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Да",
+        "answer": "Укажите ваш контактный телефон в формате 8xxxxxxxxxx",
+        "follow_up": {
+          "question": "Укажите ваш контактный телефон в формате 8xxxxxxxxxx",
+          "branches": [
+            {
+              "condition": "Номер телефона",
+              "answer": "Заявка на отключение создана. Номер будет отключен от SMS уведомлений.",
+              "follow_up": null,
+              "terminal_id": "d13027b0-7854-4ed9-bae9-e054672175fa",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Да"
+              ],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "1e0e4a19-f33b-4a69-b535-855dd29d496f",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "TELEGRAM"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "",
+        "answer": "Желаете отключить на номере который привязан к аккаунту Telegram?",
+        "follow_up": null,
+        "terminal_id": "d6e4ae80-d19b-44d8-89a5-372fdd9461bd",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "TELEGRAM"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "76d2baa2-8d1f-454d-b1ca-b222cc5c7fd1",
+    "question": "Какие уведомление требуется отключить?",
+    "branches": [
+      {
+        "condition": "Рекламные SMS",
+        "answer": "Желаете отключить на номере который привязан к аккаунту Telegram?",
+        "follow_up": {
+          "question": "Желаете отключить на номере который привязан к аккаунту Telegram?",
+          "branches": [
+            {
+              "condition": "Другой",
+              "answer": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+              "follow_up": {
+                "question": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+                "branches": [
+                  {
+                    "condition": "",
+                    "answer": "Укажите контактный телефон который требуется отключить в формате 8xxxxxxxxxx",
+                    "follow_up": null,
+                    "terminal_id": "c082c53f-4035-49e8-9f8f-074a48dfaf44",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [
+                      "Другой"
+                    ],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Номер телефона",
+                    "answer": "Заявка на отключение создана. Номер будет отключен от SMS уведомлений.",
+                    "follow_up": null,
+                    "terminal_id": "d13027b0-7854-4ed9-bae9-e054672175fa",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [
+                      "Другой"
+                    ],
+                    "type": "scenario"
+                  }
+                ]
+              },
+              "terminal_id": "c082c53f-4035-49e8-9f8f-074a48dfaf44",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "TELEGRAM"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Да",
+              "answer": "Укажите ваш контактный телефон в формате 8xxxxxxxxxx",
+              "follow_up": {
+                "question": "Укажите ваш контактный телефон в формате 8xxxxxxxxxx",
+                "branches": [
+                  {
+                    "condition": "Номер телефона",
+                    "answer": "Заявка на отключение создана. Номер будет отключен от SMS уведомлений.",
+                    "follow_up": null,
+                    "terminal_id": "d13027b0-7854-4ed9-bae9-e054672175fa",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [
+                      "Да"
+                    ],
+                    "type": "scenario"
+                  }
+                ]
+              },
+              "terminal_id": "1e0e4a19-f33b-4a69-b535-855dd29d496f",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "TELEGRAM"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "",
+              "answer": "Желаете отключить на номере который привязан к аккаунту Telegram?",
+              "follow_up": null,
+              "terminal_id": "d6e4ae80-d19b-44d8-89a5-372fdd9461bd",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "TELEGRAM"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "d6e4ae80-d19b-44d8-89a5-372fdd9461bd",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Пуш в приложении",
+        "answer": "Воспользуйтесь инструкцией для отключения ПУШ в приложении",
+        "follow_up": null,
+        "terminal_id": "8903e953-e558-4b22-a342-4b6d40b4913f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "a583dde8-094d-497e-9c17-01f6a6f4e469",
+    "question": "Укажите номер телефона для связи в формате 8xxxxxxxxxx",
+    "branches": [
+      {
+        "condition": "Номер телефона",
+        "answer": "Благодарю за предоставленную информацию, с Вами свяжется наш специалист",
+        "follow_up": null,
+        "terminal_id": "f612e6a2-bac2-4bb7-84e7-3efacdfbe076",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "TELEGRAM"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "d14fc040-76cf-465a-8443-4bcdf5d274d5",
+    "question": "Укажите Ваш контактный номер телефона в формате 8xxxxxxxxxx",
+    "branches": [
+      {
+        "condition": "Номер телефона",
+        "answer": "Благодарю за предоставленную информацию, с Вами свяжется наш специалист",
+        "follow_up": null,
+        "terminal_id": "f612e6a2-bac2-4bb7-84e7-3efacdfbe076",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "WEB"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "По умолчанию",
+        "answer": "Нам потребуется Ваш номер, чтобы с Вами связаться",
+        "follow_up": null,
+        "terminal_id": "a79e6c9a-a518-42aa-937d-3f71217006a8",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "WEB"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "WEB"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "0222098b-3111-4354-bf43-eaab7a95c1f0",
+    "question": "Также для передачи данных мне нужны ориентировочные дата и время, когда Вы забрали заказ",
+    "branches": [
+      {
+        "condition": "Дата/время",
+        "answer": "Информация будет передана сотрудникам магазина, ожидаем вас в ближайшее время!",
+        "follow_up": null,
+        "terminal_id": "93c63561-501f-4f1b-b127-06d9d633245e",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "По умолчанию",
+        "answer": "Информация будет передана сотрудникам магазина, ожидаем вас в ближайшее время!",
+        "follow_up": null,
+        "terminal_id": "93c63561-501f-4f1b-b127-06d9d633245e",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "d5203a79-485b-4409-994f-4629e29aea9f",
+    "question": "Спасибо, что сообщили! Возможно, сотрудники магазина не просканировали Ваш заказ через кассу, то есть заказ был выдан некорректно или произошел технический сбой. Приносим извинения за доставленные неудобства! Скажите, у Вас будет возможность посетить магазин для оплаты заказа?",
+    "branches": [
+      {
+        "condition": "Да",
+        "answer": "Благодарю за понимание!",
+        "follow_up": null,
+        "terminal_id": "679b8626-52bc-4896-a03f-9c63d9a10ea4",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Товар получили/статус завис"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Нет",
+        "answer": "Если посещение магазина для Вас неудобно, я могу уточнить о возможности удаленной оплаты (переводом на карту сотрудника магазина).",
+        "follow_up": null,
+        "terminal_id": "627b0a94-391f-43eb-a319-eea519fcbc17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Товар получили/статус завис"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Товар получили/статус завис"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Товар получили/статус завис"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "ac1a177c-f8e9-430d-9cc7-b8ea4c88462c",
+    "question": "Число / Главное меню",
+    "branches": [
+      {
+        "condition": "Число",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Уточните номер заказа",
+        "follow_up": null,
+        "terminal_id": "2be0c39c-8abb-40fd-9a6f-b202767a1617",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "9aed7028-823c-4e12-aadb-afbdaadebe1e",
+    "question": "2 Завис статус заказа / 3 Получить чек/Посмотреть историю покупок / 19 Скидки/промоакции / 16 Нет оплаты при получении / 15 Изменить данные покупателя",
+    "branches": [
+      {
+        "condition": "2 Завис статус заказа",
+        "answer": "Спасибо, что сообщили! Возможно, сотрудники магазина не просканировали Ваш заказ через кассу, то есть заказ был выдан некорректно или произошел технический сбой. Приносим извинения за доставленные неудобства! Скажите, у Вас будет возможность посетить магазин для оплаты заказа?",
+        "follow_up": {
+          "question": "Спасибо, что сообщили! Возможно, сотрудники магазина не просканировали Ваш заказ через кассу, то есть заказ был выдан некорректно или произошел технический сбой. Приносим извинения за доставленные неудобства! Скажите, у Вас будет возможность посетить магазин для оплаты заказа?",
+          "branches": [
+            {
+              "condition": "Да",
+              "answer": "Благодарю за понимание!",
+              "follow_up": null,
+              "terminal_id": "679b8626-52bc-4896-a03f-9c63d9a10ea4",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Товар получили/статус завис"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Нет",
+              "answer": "Если посещение магазина для Вас неудобно, я могу уточнить о возможности удаленной оплаты (переводом на карту сотрудника магазина).",
+              "follow_up": null,
+              "terminal_id": "627b0a94-391f-43eb-a319-eea519fcbc17",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Товар получили/статус завис"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Товар получили/статус завис"
+              ],
+              "type": "technical"
+            },
+            {
+              "condition": "***",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Товар получили/статус завис"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "d5203a79-485b-4409-994f-4629e29aea9f",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "3 Получить чек/Посмотреть историю покупок",
+        "answer": "В личном кабинете — в разделе «История заказов» — отображается информация только по покупкам, совершенным в интернет-магазине. По покупкам, совершенным в розничных магазинах, на подтвержденный адрес электронной почты направляются электронные чеки. Рекомендую проверить папку «Спам» по адресу: {email_notification}.",
+        "follow_up": null,
+        "terminal_id": "20c68be3-6c1e-4609-978b-ea079bc35295",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "19 Скидки/промоакции",
+        "answer": "{answer}",
+        "follow_up": null,
+        "terminal_id": "dc487d58-f62a-4317-b740-3e5f5425ce3e",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "16 Нет оплаты при получении",
+        "answer": "Предоплата нужна для товаров, которых пока нет в наличии, и которые мы доставим в магазин специально для Вас. Если все товары из Вашего заказа есть в магазине, предоплата не требуется. Если мы не сможем доставить какие-то товары, деньги вернутся на Вашу карту.",
+        "follow_up": null,
+        "terminal_id": "97adc220-7182-4443-8ac9-9ff2a517ac01",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "15 Изменить данные покупателя",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "4 Условия доставки/Самовывоза",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "5 Коммерческое предложение",
+        "answer": "Ваше предложение принято!!! Уже передаю его на рассмотрение Желаю хорошего дня!",
+        "follow_up": null,
+        "terminal_id": "2510daf7-76aa-4082-b2cd-ab359f0085a1",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "6 Жалоба на качество товара",
+        "answer": "Если товар, приобретенный в магазинах нашей сети, является бракованным/ненадлежащего качества, Вы можете его обменять или вернуть в течение 14 дней со дня покупки. Для урегулирования данной ситуации необходимо обратиться к управляющему магазина, в котором был куплен товар, с чеком и паспортом. При отсутствии чека необходимо сообщить сотрудникам магазина дату и время посещения магазина. Решение о возврате или обмене товара принимает руководитель магазина. Каждая ситуация рассматривается индивиду",
+        "follow_up": null,
+        "terminal_id": "70716afe-00bc-4a2a-a9c3-0ce1ba98d026",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "10 Проблема Авторизации/Регистрации",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "17 Подарочный сертификат/дисконтная карта",
+        "answer": "Оферта — это предложение заключить договор на заранее определенных условиях. Условия можно принять или не принять, но изменить их нельзя. Подписывая оферту, Вы даете согласие на покупку сертификата за указанную цену и соглашаетесь с условиями действия сертификата.",
+        "follow_up": null,
+        "terminal_id": "5f841af3-36a5-4038-92cd-783a901907bd",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "11 Технический сбой сайта/Приложения",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "7 Жалоба",
+        "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+        "follow_up": {
+          "question": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+          "branches": [
+            {
+              "condition": "Дополнить информацию",
+              "answer": "Записываю...",
+              "follow_up": {
+                "question": "Записываю...",
+                "branches": [
+                  {
+                    "condition": "По умолчанию",
+                    "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+                    "follow_up": null,
+                    "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [
+                      "Дополнить информацию"
+                    ],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "По умолчанию",
+              "answer": "Ваше обращение зафиксировано! Желаете что-то добавить?",
+              "follow_up": null,
+              "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Передать обращение",
+              "answer": "Ваше обращение передано, ожидайте обратной связи, всего доброго",
+              "follow_up": null,
+              "terminal_id": "08059f6d-953b-4ce4-851f-41dbb110e683",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "f52ca416-731d-4b64-9245-cef5a591ab43",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "9 Ассортимент",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "12 Возврат денег",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "1 Где мой заказ",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "14 Цена отличается",
+        "answer": "В магазинах и на сайте стоимость товаров и акции могут отличаться",
+        "follow_up": null,
+        "terminal_id": "374e7ae9-6d89-46a8-9345-d4ba3b89f4d7",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "8 Отметить/восстановить заказ",
+        "answer": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+        "follow_up": {
+          "question": "8.1 Отменить заказ / 8.2 Восстановить заказ",
+          "branches": [
+            {
+              "condition": "8.1 Отменить заказ",
+              "answer": "Вы уверены, что хотите отменить заказ EO{order_number}?",
+              "follow_up": null,
+              "terminal_id": "acecf65d-7139-48bb-88de-1306ae9caad0",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "8.2 Восстановить заказ",
+              "answer": "К сожалению, по техническим причинам, мы не можем восстановить уже отмененный заказ Но Вы всегда можете оформить его заново!",
+              "follow_up": null,
+              "terminal_id": "edef8f16-16cd-4624-b32f-f50e95762dab",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "18 Акции с подарком",
+        "answer": "{answer}",
+        "follow_up": null,
+        "terminal_id": "dc487d58-f62a-4317-b740-3e5f5425ce3e",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "{lastError}",
+        "follow_up": null,
+        "terminal_id": "51762d35-d823-438e-a278-5c2b2256b451",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "{lastError}",
+        "follow_up": null,
+        "terminal_id": "51762d35-d823-438e-a278-5c2b2256b451",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "Уточните пожалуйста город и район, в котором вам необходимо подобрать магазин или пункт выдачи",
+        "follow_up": {
+          "question": "Уточните пожалуйста город и район, в котором вам необходимо подобрать магазин или пункт выдачи",
+          "branches": [
+            {
+              "condition": "",
+              "answer": "По вашему запросу найдены адреса: {result}",
+              "follow_up": null,
+              "terminal_id": "e8344882-4f25-40ea-8d6a-623446d77117",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "c34f46b9-fe3b-4977-b272-0cc8f375c269",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Есть результат"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "f855206b-b5d7-4feb-b0e9-74b10f1fbb88",
+    "question": "Телефон / Да/Согласие / Email / Нет/Отказ / Главное меню",
+    "branches": [
+      {
+        "condition": "Телефон",
+        "answer": "Номер телефона сохранен! Добавить еще один номер или электронный адрес?",
+        "follow_up": null,
+        "terminal_id": "c0ef8131-45d0-4c70-bd34-e6ac198b8b67",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Да/Согласие",
+        "answer": "Записываю...",
+        "follow_up": null,
+        "terminal_id": "1a08e19b-e767-4b3b-8191-ea35601861e8",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Email",
+        "answer": "Адрес электронный почты сохранен! Добавить еще один адрес или номер телефона?",
+        "follow_up": null,
+        "terminal_id": "dea570f6-f6cf-430a-981a-a70d9284e841",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Нет/Отказ",
+        "answer": "Ваше предложение принято!!! Уже передаю его на рассмотрение Желаю хорошего дня!",
+        "follow_up": null,
+        "terminal_id": "2510daf7-76aa-4082-b2cd-ab359f0085a1",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Что-то пошло не так... Хотите продолжить оформление или выйти в главное меню?",
+        "follow_up": {
+          "question": "Что-то пошло не так... Хотите продолжить оформление или выйти в главное меню?",
+          "branches": [
+            {
+              "condition": "***",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Продолжить",
+              "answer": "Отсутствуют контактные данные Укажите, пожалуйста, номер телефона или электронный адрес, чтобы мы могли с Вами связаться Для корректного отображения информации вводите контакты по одному!",
+              "follow_up": null,
+              "terminal_id": "41f93acb-4b6e-4a14-8a08-8634be467e1c",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "6480afcd-606d-4e81-9516-32e7825e5961",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "b4caeb1b-44c6-48a5-80a8-57026ad6125f",
+    "question": "Введите новый адрес электронной почты",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Ваша новая почта: {client_email} Все верно?",
+        "follow_up": {
+          "question": "Ваша новая почта: {client_email} Все верно?",
+          "branches": [
+            {
+              "condition": "Изменить",
+              "answer": "Введите новый адрес электронной почты",
+              "follow_up": null,
+              "terminal_id": "b4caeb1b-44c6-48a5-80a8-57026ad6125f",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Да",
+              "answer": "Заявка на изменение адреса электронной почты оформлена!",
+              "follow_up": null,
+              "terminal_id": "22600af7-f174-4c41-bb0b-63472f885e5c",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "c4256cac-e44f-4139-a930-7836794da9cd",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "Есть почта",
+          "Изменить",
+          "Электронная почта"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Есть почта",
+          "Изменить",
+          "Электронная почта"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "c4256cac-e44f-4139-a930-7836794da9cd",
+    "question": "Ваша новая почта: {client_email} Все верно?",
+    "branches": [
+      {
+        "condition": "Изменить",
+        "answer": "Введите новый адрес электронной почты",
+        "follow_up": {
+          "question": "Введите новый адрес электронной почты",
+          "branches": [
+            {
+              "condition": "***",
+              "answer": "Ваша новая почта: {client_email} Все верно?",
+              "follow_up": null,
+              "terminal_id": "c4256cac-e44f-4139-a930-7836794da9cd",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Есть почта",
+                "Изменить",
+                "Электронная почта"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Есть почта",
+                "Изменить",
+                "Электронная почта"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "b4caeb1b-44c6-48a5-80a8-57026ad6125f",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Да",
+        "answer": "Заявка на изменение адреса электронной почты оформлена!",
+        "follow_up": null,
+        "terminal_id": "22600af7-f174-4c41-bb0b-63472f885e5c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "616af886-90cd-4c86-9329-b89534c6f913",
+    "question": "Статус заказа / Сотрудничество / Проблема с товаром / С авторизацией / \"Акции и Скидки\"",
+    "branches": [
+      {
+        "condition": "Статус заказа",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Сотрудничество",
+        "answer": "Пожалуйста, представьтесь и расскажите о Вашем предложении.",
+        "follow_up": {
+          "question": "Пожалуйста, представьтесь и расскажите о Вашем предложении.",
+          "branches": [
+            {
+              "condition": "***",
+              "answer": "Ваше предложение принято!!! Уже передаю его на рассмотрение Желаю хорошего дня!",
+              "follow_up": null,
+              "terminal_id": "2510daf7-76aa-4082-b2cd-ab359f0085a1",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Сотрудничество"
+              ],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0cd12943-9578-4fcc-9bb7-11e3cfa702d8",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Проблема с товаром",
+        "answer": "Расскажите поподробнее о возникшей проблеме.",
+        "follow_up": null,
+        "terminal_id": "8ab851f1-e53e-441c-9493-dc4b52eb6361",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "С авторизацией",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "\"Акции и Скидки\"",
+        "answer": "Расскажите поподробнее, что конкретно Вас интересует?",
+        "follow_up": null,
+        "terminal_id": "05a99c04-72ca-4929-81a4-2b8334462a90",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "ИНТРАДЕСК(ТЕСТ)",
+        "answer": "Выберите статус",
+        "follow_up": {
+          "question": "Выберите статус",
+          "branches": [
+            {
+              "condition": "97389 Бухгалтерия в работе",
+              "answer": null,
+              "follow_up": null,
+              "type": "technical"
+            },
+            {
+              "condition": "\"Статус закрыто\"",
+              "answer": "Закрыто!",
+              "follow_up": null,
+              "terminal_id": "482a5b86-0487-49e1-bd89-1fe80fab4575",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "тест",
+              "answer": "все хорошо!",
+              "follow_up": null,
+              "terminal_id": "aa83150e-4bd5-4995-b15c-a572eb668e34",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "Уточнение",
+              "answer": "Уточнение",
+              "follow_up": null,
+              "terminal_id": "351ba515-db7c-4189-a1de-849314f2404b",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            }
+          ]
+        },
+        "terminal_id": "0ea750bb-12ab-4618-a72d-db97e6108b23",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Как оформить заказ?",
+        "answer": "Для оформления заказа, Вам необходимо, предварительно авторизовавшись в своем «Личном кабинете», сложить товары в корзину, далее выбрать Ваш город на странице оформления заказа и удобный способ получения заказа. Если необходимо помочь оформить заказ, позвоните нам на горячую линию 8 (800) 707-47-47 с 9 до 21, звонок бесплатный). Мы постараемся помочь.",
+        "follow_up": null,
+        "terminal_id": "bb65de94-eb26-4c0f-a298-9cf5876bc2e6",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "0cd12943-9578-4fcc-9bb7-11e3cfa702d8",
+    "question": "Пожалуйста, представьтесь и расскажите о Вашем предложении.",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Ваше предложение принято!!! Уже передаю его на рассмотрение Желаю хорошего дня!",
+        "follow_up": null,
+        "terminal_id": "2510daf7-76aa-4082-b2cd-ab359f0085a1",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Сотрудничество"
+        ],
+        "type": "scenario"
+      }
+    ],
+    "topic": "cooperation"
+  },
+  {
+    "question_id": "a7cb8470-7909-4fbe-9ed0-0de9b076f2af",
+    "question": "Заполните форму",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Ваше предложение принято!!! Уже передаю его на рассмотрение Желаю хорошего дня!",
+        "follow_up": null,
+        "terminal_id": "2510daf7-76aa-4082-b2cd-ab359f0085a1",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "aeb85482-3a89-4fc1-9357-905cfcab3b12",
+    "question": "Что-то пошло не так... Хотите продолжить оформление заявки или выйти в главное меню?",
+    "branches": [
+      {
+        "condition": "Продолжить",
+        "answer": "Проверьте текст обращения: «{comment}» Для правильной обработки информации также прикрепите изображение, демонстрирующее Вашу проблему (скриншот и т.п.)",
+        "follow_up": null,
+        "terminal_id": "3dd012d9-2e78-431d-88a8-25848c90e73c",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "0a720f31-c58a-486f-9f0c-b965804cf220",
+    "question": "Что-то пошло не так... Хотите продолжить оформление заявки или выйти в главное меню?",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "3"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "Продолжить",
+        "answer": "Проверьте данные: Реквизиты: {requisites} Номер карты: {card}",
+        "follow_up": null,
+        "terminal_id": "5b2d211a-7f28-4fb5-883b-ed8cd49faaf3",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "3"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "675695c9-3b5b-4bb4-b0ce-86c53be97a14",
+    "question": "Уточните, какие данные Вы хотите изменить: номер телефона или электронный адрес?",
+    "branches": [
+      {
+        "condition": "Электронная почта",
+        "answer": "Введите новый адрес электронной почты",
+        "follow_up": {
+          "question": "Введите новый адрес электронной почты",
+          "branches": [
+            {
+              "condition": "***",
+              "answer": "Ваша новая почта: {client_email} Все верно?",
+              "follow_up": {
+                "question": "Ваша новая почта: {client_email} Все верно?",
+                "branches": [
+                  {
+                    "condition": "Изменить",
+                    "answer": "Введите новый адрес электронной почты",
+                    "follow_up": null,
+                    "terminal_id": "b4caeb1b-44c6-48a5-80a8-57026ad6125f",
+                    "terminal_type": "QuestionNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Главное меню",
+                    "answer": "Выберите категорию из списка или напишите свой вопрос:",
+                    "follow_up": null,
+                    "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Да",
+                    "answer": "Заявка на изменение адреса электронной почты оформлена!",
+                    "follow_up": null,
+                    "terminal_id": "22600af7-f174-4c41-bb0b-63472f885e5c",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  }
+                ]
+              },
+              "terminal_id": "c4256cac-e44f-4139-a930-7836794da9cd",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [
+                "Есть почта",
+                "Изменить",
+                "Электронная почта"
+              ],
+              "type": "scenario"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [
+                "Есть почта",
+                "Изменить",
+                "Электронная почта"
+              ],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "b4caeb1b-44c6-48a5-80a8-57026ad6125f",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Номер телефона",
+        "answer": "Если Вы желаете изменить номер телефона по карте, то обратитесь, пожалуйста, на горячую линию: 8-800-707-4747 с 9.00 до 21.00 (звонок бесплатный) Изменения по регистрационным данным покупателя возможно внести только после прохождения процедуры верификации (подтверждение номера телефона). В момент общения с оператором Вам будет выслан проверочный код. После сообщения данного кода специалисту, информация будет скорректирована!",
+        "follow_up": null,
+        "terminal_id": "7da4468b-418b-42f8-bee2-d738b3688237",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "profile"
+  },
+  {
+    "question_id": "8801b766-a2b3-4c5c-b423-5fb12d70b192",
+    "question": "Продлить сертификат / Другие вопросы по сертификату / Главное меню",
+    "branches": [
+      {
+        "condition": "Продлить сертификат",
+        "answer": "Укажите электронную почту, которую указали при оформлении покупки сертификата",
+        "follow_up": null,
+        "terminal_id": "1b7b6d30-0831-449c-9947-28a09e45e56a",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Другие вопросы по сертификату",
+        "answer": "Главное меню",
+        "follow_up": {
+          "question": "Главное меню",
+          "branches": [
+            {
+              "condition": "",
+              "answer": "Для возврата средств прошу предоставить банковские реквизиты. Посмотреть их можно в мобильном банке в информации о карте. Вводите по порядку:",
+              "follow_up": null,
+              "terminal_id": "4cc01ec1-3030-467f-bc13-9a88a24585a7",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "",
+              "answer": "Уточните: какой способ оплаты сертификатом Вас интересует?",
+              "follow_up": {
+                "question": "Уточните: какой способ оплаты сертификатом Вас интересует?",
+                "branches": [
+                  {
+                    "condition": "Оплатить одним сертификатом",
+                    "answer": "Оплата Подарочным сертификатом возможна только в магазине и на те заказы, которые собираются в магазине. При других вариантах получения заказа оплата Подарочным сертификатом невозможна. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+                    "follow_up": null,
+                    "terminal_id": "fcc87bba-d246-46e0-ba2b-c245703bc650",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Оплатить несколькими сертификатами",
+                    "answer": "Вы можете оплатить одну покупку несколькими сертификатами. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+                    "follow_up": null,
+                    "terminal_id": "a41ac248-7750-4bc3-b031-1f373b7d18a0",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  },
+                  {
+                    "condition": "Оплатить онлайн",
+                    "answer": "Оплата Подарочным сертификатом возможна на те заказы, которые собираются в магазине (можно выбрать оплату при получении при оформлении заказа). При других вариантах получения заказа оплата Подарочным сертификатом невозможна. Обращаю Ваше внимание, если стоимость покупки меньше номинала предъявляемых Подарочных сертификатов, то разница сгорает.",
+                    "follow_up": null,
+                    "terminal_id": "84d34a2e-f272-4cd2-baa2-483ebc884dcf",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "scenario"
+                  }
+                ]
+              },
+              "terminal_id": "1884a85d-9a38-4fae-90d5-02a3237b2392",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Выберите категорию из списка или напишите свой вопрос:",
+              "follow_up": null,
+              "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "***",
+              "answer": "Ознакомиться с вариантами подарочных сертификатов, их номиналом и их приобрести, можно на нашем сайте 🤗: https://www.podrygka.ru/electronic_gift/",
+              "follow_up": null,
+              "terminal_id": "56afc9e1-8739-4999-819d-053e07d4f8bb",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "",
+              "answer": "Ознакомиться с вариантами подарочных сертификатов, их номиналом и их приобрести, можно на нашем сайте 🤗: https://www.podrygka.ru/electronic_gift/",
+              "follow_up": null,
+              "terminal_id": "56afc9e1-8739-4999-819d-053e07d4f8bb",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "",
+              "answer": "Срок окончания сертификата {sert_number} {sert_date}",
+              "follow_up": null,
+              "terminal_id": "e761462c-9709-44cd-99fd-e62dfee25f70",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "9b322b33-87bf-4722-a80d-2756823a86c8",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "cards"
+  },
+  {
+    "question_id": "017cc35b-5bc5-4a0c-845c-e08ea35a46bd",
+    "question": "Главное меню / sert_number",
+    "branches": [
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "sert_number",
+        "answer": "Срок окончания сертификата {sert_number} {sert_date}",
+        "follow_up": null,
+        "terminal_id": "e761462c-9709-44cd-99fd-e62dfee25f70",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "5a28a961-93fb-4a96-96a5-3aa2df91a887",
+    "question": "Приветствие",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Приветствие",
+        "answer": "~ Здравствуйте еще раз 🤗 ~ Как здорово, что Вы заглянули в Подружку! Пусть этот день будет наполнен красотой и приятными открытиями!",
+        "follow_up": null,
+        "terminal_id": "5be7e164-2c60-4b46-9d3b-61bb0ae9e108",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "f381a57e-cf04-404f-a35b-2e1ee9b2719c",
+    "question": "Главное меню",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "Сожалеем о случившемся. За товар мы вернем денежные средства. Для этого необходимо заполнить заявление (во вложении) и прислать копию чека. Также в письме прошу Вас указать реквизиты для возврата, посмотреть их можно в мобильном банке в информации о карте. - номер расчетного счета: - БИК: - наименование банка: - ФИО держателя: - номер карты (необязательно). После получения документов мы направим Вам уведомление.",
+        "follow_up": null,
+        "terminal_id": "8df51573-572b-4dd5-9e0f-71e53e5a59c5",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Выдан получателю"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "При предоплате по заказам денежные средства не снимаются, а резервируются, т.е. остаются у Вас на счету, но не доступны для пользования. Разница между резервом и оплатой осталась на вашей карте. Уведомления о возврате банк не отправляет и не отображает как отдельную транзакцию (это не является пополнением счета). Необходимо проверять не историю в приложении, и не смс, а выписку по лицевому счету/счету, к которому привязана карта. В некоторый банках это называется «детализация по счету». В разных",
+        "follow_up": null,
+        "terminal_id": "6be6ad2a-6486-467e-80eb-bed64704eae2",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Выдан получателю"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "***",
+        "answer": "Уточните причину возврата:",
+        "follow_up": null,
+        "terminal_id": "a860f72e-91be-4c00-80fe-0ccfb3f8e422",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Выдан получателю"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Не удалось найти заказ EO{order_number} Попробуйте ввести номер заказа еще раз!",
+        "follow_up": null,
+        "terminal_id": "304955fa-9674-4c76-ac93-ab585aed7c17",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "Выдан получателю"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "941d7e7b-70dd-48f3-9162-654697edddbb",
+    "question": "Главное меню",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "{answer}",
+        "follow_up": null,
+        "terminal_id": "dc487d58-f62a-4317-b740-3e5f5425ce3e",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "dd811e08-c9db-4d02-b925-4fd4cf8f6dba",
+    "question": "Я робот помощник по акциям компании. Задайте любой вопрос на эту тему",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "{answer}",
+        "follow_up": null,
+        "terminal_id": "dc487d58-f62a-4317-b740-3e5f5425ce3e",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "promotions"
+  },
+  {
+    "question_id": "0ea750bb-12ab-4618-a72d-db97e6108b23",
+    "question": "Выберите статус",
+    "branches": [
+      {
+        "condition": "97389 Бухгалтерия в работе",
+        "answer": null,
+        "follow_up": null,
+        "type": "technical"
+      },
+      {
+        "condition": "\"Статус закрыто\"",
+        "answer": "Закрыто!",
+        "follow_up": null,
+        "terminal_id": "482a5b86-0487-49e1-bd89-1fe80fab4575",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "тест",
+        "answer": "все хорошо!",
+        "follow_up": null,
+        "terminal_id": "aa83150e-4bd5-4995-b15c-a572eb668e34",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Уточнение",
+        "answer": "Уточнение",
+        "follow_up": null,
+        "terminal_id": "351ba515-db7c-4189-a1de-849314f2404b",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "4dcc27e0-7ceb-4642-b198-4affa595c16a",
+    "question": "Что-то пошло не так... Пожалуйста, повторите Ваш вопрос",
+    "branches": [
+      {
+        "condition": "***",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "13192262-1633-4651-b480-3a11a45388e5",
+    "question": "Подскажите пожалуйста, на каком этапе вы обнаружили, что товар не соответствует тому, что покупали?",
+    "branches": [
+      {
+        "condition": "Дома",
+        "answer": "Ваше обращение переадресовано в Отдел возврата на evozvrat@taber.ru . Специалист Отдела возврата свяжется с Вами для урегулирования данной ситуации в будние дни в порядке очередности.",
+        "follow_up": null,
+        "terminal_id": "096c71e2-957c-4e3d-a58e-7bf70e743e05",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "не тот товар"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "В магазине",
+        "answer": "В случае обнаружения в заказе брака или несоответствий заказанным товарам Вы можете оформить возврат денежных средств. Для урегулирования данной ситуации, пожалуйста, обратитесь в магазин, в котором забирали заказ. Вернуть товар из интернет-заказа Вы можете в течение 7 дней с момента получения заказа. При себе необходимо иметь товар, паспорт, чек. Если чек не сохранился, необходимо сообщить сотруднику магазина дату и время покупки, чтобы продавец смог восстановить копию чека. Приносим свои изви",
+        "follow_up": null,
+        "terminal_id": "f554df72-d7a1-435b-b3b3-2b231cd8ce38",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "не тот товар"
+        ],
+        "type": "scenario"
+      },
+      {
+        "condition": "Меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [
+          "не тот товар"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "complaints"
+  },
+  {
+    "question_id": "44989eb9-8ce1-47d0-927e-9b663d636bf8",
+    "question": "К сожалению, заказ EO{order_number} был выдан некорректно, сотрудники его не просканировали при выдаче или произошел технический сбой. Для проведения дальнейшей проверки просьба уточнить дату и время получения заказа (примерно).",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+        "follow_up": {
+          "question": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+          "branches": [
+            {
+              "condition": "Приду в магазин ",
+              "answer": "Ваше обращение зафиксировано, ожидайте обратной связи.",
+              "follow_up": null,
+              "terminal_id": "b180bcbe-592f-46af-a948-677e749127da",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "Переведу деньги",
+              "answer": "Ваше обращение зафиксировано, ожидайте обратной связи.",
+              "follow_up": null,
+              "terminal_id": "64225287-e60c-4d53-a711-fb61ecb919eb",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "scenario"
+            },
+            {
+              "condition": "Главное меню",
+              "answer": "Любое намерение/Не распознано / Проверка номера",
+              "follow_up": {
+                "question": "Любое намерение/Не распознано / Проверка номера",
+                "branches": [
+                  {
+                    "condition": "Любое намерение/Не распознано",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  },
+                  {
+                    "condition": "Проверка номера",
+                    "answer": "Блок2: {lastError}",
+                    "follow_up": null,
+                    "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+                    "terminal_type": "InformationNode",
+                    "source_context_conditions": [],
+                    "type": "technical"
+                  }
+                ]
+              },
+              "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+              "terminal_type": "QuestionNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "83061b45-cf4f-4ec5-9e39-bf70bc694161",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "я получил заказ"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "",
+        "answer": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+        "follow_up": null,
+        "terminal_id": "83061b45-cf4f-4ec5-9e39-bf70bc694161",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "я получил заказ"
+        ],
+        "type": "technical"
+      },
+      {
+        "condition": "главное меню",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": null,
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [
+          "я получил заказ"
+        ],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "83061b45-cf4f-4ec5-9e39-bf70bc694161",
+    "question": "Также, пожалуйста, уточните, когда Вам будет удобно обратиться в магазин для проведения оплаты заказа? Мы передадим информацию сотрудникам. Если Вы хотите оплатить заказ удаленно, т.е. перевести денежные средства на карту сотруднику магазина, то сообщите нам об этом в ответ на это письмо, мы согласу",
+    "branches": [
+      {
+        "condition": "Приду в магазин ",
+        "answer": "Ваше обращение зафиксировано, ожидайте обратной связи.",
+        "follow_up": null,
+        "terminal_id": "b180bcbe-592f-46af-a948-677e749127da",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Переведу деньги",
+        "answer": "Ваше обращение зафиксировано, ожидайте обратной связи.",
+        "follow_up": null,
+        "terminal_id": "64225287-e60c-4d53-a711-fb61ecb919eb",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Главное меню",
+        "answer": "Любое намерение/Не распознано / Проверка номера",
+        "follow_up": {
+          "question": "Любое намерение/Не распознано / Проверка номера",
+          "branches": [
+            {
+              "condition": "Любое намерение/Не распознано",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            },
+            {
+              "condition": "Проверка номера",
+              "answer": "Блок2: {lastError}",
+              "follow_up": null,
+              "terminal_id": "d369e2b0-34c9-419d-90aa-b302e0185bc9",
+              "terminal_type": "InformationNode",
+              "source_context_conditions": [],
+              "type": "technical"
+            }
+          ]
+        },
+        "terminal_id": "514121de-a0ca-472d-b193-749ac4450bc1",
+        "terminal_type": "QuestionNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "orders"
+  },
+  {
+    "question_id": "c34f46b9-fe3b-4977-b272-0cc8f375c269",
+    "question": "Уточните пожалуйста город и район, в котором вам необходимо подобрать магазин или пункт выдачи",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "По вашему запросу найдены адреса: {result}",
+        "follow_up": null,
+        "terminal_id": "e8344882-4f25-40ea-8d6a-623446d77117",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "5270230d-4b10-49b8-bf9b-3ef408bd915b",
+    "question": "Подскажите, удалось ли решить проблему своими силами?",
+    "branches": [
+      {
+        "condition": "",
+        "answer": "Давайте оформим заявку в технический отдел 🤔 Уточните, пожалуйста: Какое устройство Вы используете и какая у Вас версия браузера/приложения?",
+        "follow_up": null,
+        "terminal_id": "6fdb6cd6-6b2e-459b-986e-440e6df86fab",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      },
+      {
+        "condition": "Да",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "other"
+  },
+  {
+    "question_id": "dacd0e59-53ed-440e-b988-29d09c0ba927",
+    "question": "не привезли товар / срок годности/подделка / Пересорт / Повреждён / Подделка",
+    "branches": [
+      {
+        "condition": "не привезли товар",
+        "answer": "Чтобы оперативно разобраться и отправить ваш товар, подскажите, пожалуйста, артикул, название и количество",
+        "follow_up": null,
+        "terminal_id": "319d89d1-f949-4f43-8476-fac77da3e116",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "срок годности/подделка",
+        "answer": "Для фиксации претензии просим направить фотографию полученного товара, + фото штрихкода товара. Все проверим и сориентируем по дальнейшим действиям",
+        "follow_up": null,
+        "terminal_id": "24aaaad2-0600-4a60-867c-623cb0891995",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Пересорт",
+        "answer": "Для фиксации претензии просим направить фотографию полученного товара, + фото штрихкода товара. Все проверим и сориентируем по дальнейшим действиям",
+        "follow_up": null,
+        "terminal_id": "24aaaad2-0600-4a60-867c-623cb0891995",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Повреждён",
+        "answer": "Для фиксации претензии просим направить фотографию полученного товара, + фото штрихкода товара. Все проверим и сориентируем по дальнейшим действиям",
+        "follow_up": null,
+        "terminal_id": "b08949d0-4590-455d-9244-ff6f96c6268f",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Подделка",
+        "answer": "Для фиксации претензии просим направить фотографию полученного товара, + фото штрихкода товара. Все проверим и сориентируем по дальнейшим действиям",
+        "follow_up": null,
+        "terminal_id": "587fd571-34ff-4aba-8254-06224f91ebc6",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "не подошло",
+        "answer": "Для фиксации претензии просим направить фотографию полученного товара, + фото штрихкода товара. Все проверим и сориентируем по дальнейшим действиям",
+        "follow_up": null,
+        "terminal_id": "587fd571-34ff-4aba-8254-06224f91ebc6",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "\"Не понравилось\"",
+        "answer": "Для фиксации претензии просим направить фотографию полученного товара, + фото штрихкода товара. Все проверим и сориентируем по дальнейшим действиям",
+        "follow_up": null,
+        "terminal_id": "587fd571-34ff-4aba-8254-06224f91ebc6",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "scenario"
+      },
+      {
+        "condition": "Меню",
+        "answer": "Выберите категорию из списка или напишите свой вопрос:",
+        "follow_up": null,
+        "terminal_id": "5853574c-950a-4cb6-93e2-932e697c6132",
+        "terminal_type": "InformationNode",
+        "source_context_conditions": [],
+        "type": "technical"
+      }
+    ],
+    "topic": "complaints"
+  }
+]

@@ -1,0 +1,8 @@
+.venv/
+.ruff_cache/
+.tmp/
+__pycache__/
+*.pyc
+node_modules/
+.env
+*.Zone.Identifier

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Sheets Helper"
+  short_description: "Project-local helper for Sheets integration used by Twin24 flows"
+  default_prompt: "Use the google-sheets skill and the advisory helper to inspect, validate, compare, and explain spreadsheet-based requests in this project. Treat sheet data as a hint, not the final source of truth."

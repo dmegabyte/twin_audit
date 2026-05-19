@@ -1,0 +1,13 @@
+[Unit]
+Description=Twin24 MCP security snapshot daemon
+After=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/ser/projects/TWIN_AUDIT/.venv/bin/python /home/ser/projects/TWIN_AUDIT/scripts/mcp_security_daemon.py --interval 300
+Restart=always
+RestartSec=30
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=default.target

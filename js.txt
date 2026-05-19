@@ -1,0 +1,84 @@
+console.log('🚀 Twin24 Перехватчик (ФИНАЛЬНЫЙ v5)');
+
+if (!window._safeFetch) {
+  window._safeFetch = fetch.bind(globalThis);
+}
+
+window.fetch = async (...args) => {
+  const original = args[0];
+  const options = args[1];
+
+  let url = '';
+  let method = 'GET';
+  let bodyData = null;
+
+  // ===============================
+  // 🔑 CAPTURE BODY ДО fetch
+  // ===============================
+  if (original instanceof Request) {
+    url = original.url;
+    method = original.method.toUpperCase();
+
+    if (!original.bodyUsed) {
+      try {
+        const cloneForRead = original.clone();
+        const text = await cloneForRead.text();
+
+        if (text) {
+          bodyData = JSON.parse(text);
+        }
+      } catch (_) {
+        // не JSON — игнорируем
+      }
+    }
+  } else if (typeof original === 'string') {
+    url = original;
+    method = (options?.method || 'GET').toUpperCase();
+
+    if (options?.body && typeof options.body === 'string') {
+      try {
+        bodyData = JSON.parse(options.body);
+      } catch (_) {}
+    }
+  }
+
+  // ===============================
+  // 🔁 ВЫЗОВ ОРИГИНАЛЬНОГО FETCH
+  // ===============================
+  const response = await window._safeFetch(...args);
+
+  // ===============================
+  // 🎯 УСЛОВИЕ СОХРАНЕНИЯ
+  // ===============================
+  const isBotSave =
+    method === 'PUT' &&
+    typeof url === 'string' &&
+    url.includes('/bot/api/v1/bots/') &&
+    bodyData?.name;
+
+  if (!isBotSave) return response;
+
+  try {
+    console.log('💾 СОХРАНЕНИЕ:', bodyData.name);
+
+    const blob = new Blob(
+      [JSON.stringify(bodyData, null, 2)],
+      { type: 'application/json' }
+    );
+
+    const fileUrl = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = fileUrl;
+    a.download = `SAVE-${bodyData.name}-${Date.now()}.json`;
+    a.click();
+    URL.revokeObjectURL(fileUrl);
+
+    console.log('✅ Файл скачан');
+  } catch (e) {
+    console.warn('⚠️ Ошибка сохранения:', e);
+  }
+
+  return response;
+};
+
+console.log('✅ Установлен v5');

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Twin24 Workflow Audit"
+  short_description: "Analyze and explain Twin24 workflow JSON safely"
+  default_prompt: "Use $twin24-workflow-audit to inspect this Twin24 workflow JSON: verify with `tw doctor` if needed, start with `tw explain` for a newcomer-friendly scenario report or `tw summary` for structure, then trace branches and report logic issues without exposing secrets verbatim."
