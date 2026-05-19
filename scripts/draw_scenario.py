@@ -13,20 +13,20 @@ from xml.etree import ElementTree as ET
 from xml.sax.saxutils import escape
 
 CLUSTER_W = 1100
-CLUSTER_GAP_X = 120
-CLUSTER_GAP_Y = 100
+CLUSTER_GAP_X = 160
+CLUSTER_GAP_Y = 120
 MARGIN_X = 60
-MARGIN_Y = 60
+MARGIN_Y = 80
 COLUMNS = 2
 
 ENTRY_PAD_X = 20
 ENTRY_PAD_Y = 20
-ENTRY_GAP_Y = 70
+ENTRY_GAP_Y = 110
 
-QUESTION_GAP_Y = 28
-ROW_GAP_Y = 30
-BRANCH_GAP_X = 24
-FOLLOW_UP_GAP_Y = 34
+QUESTION_GAP_Y = 42
+ROW_GAP_Y = 60
+BRANCH_GAP_X = 40
+FOLLOW_UP_GAP_Y = 60
 
 QUESTION_MIN_W = 180
 QUESTION_MAX_W = 260
@@ -53,11 +53,13 @@ SUBANSWER_STYLE = (
 )
 PRIMARY_EDGE_STYLE = (
     'fontSize=8;spacing=2;strokeColor=#388E3C;'
-    'edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;'
+    'edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=20;rounded=0;'
+    'exitPerimeter=1;entryPerimeter=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;'
 )
 SECONDARY_EDGE_STYLE = (
     'fontSize=8;spacing=2;strokeColor=#E65100;'
-    'edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;'
+    'edgeStyle=orthogonalEdgeStyle;orthogonalLoop=1;jettySize=20;rounded=0;'
+    'exitPerimeter=1;entryPerimeter=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;'
 )
 
 Q_STYLE = (
@@ -261,10 +263,13 @@ def layout_question(cnt, measure, left, top, width, cells, edges, depth=0):
     for row in measure['rows']:
         row_x = block_left + (measure['width'] - row['width']) / 2
         branch_x = row_x
+        row_bottom = cursor_y + row['height']
+        follow_route_y = row_bottom + 20
 
         for branch in row['branches']:
             ans_x = branch_x + (branch['width'] - branch['answer_w']) / 2
             ans_y = cursor_y
+            ans_center_x = ans_x + branch['answer_w'] / 2
 
             a_cell = cnt.next('_a')
             add_cell(
@@ -287,14 +292,19 @@ def layout_question(cnt, measure, left, top, width, cells, edges, depth=0):
 
             if branch['follow_up']:
                 follow = branch['follow_up']
-                follow_left = ans_x + (branch['answer_w'] - follow['width']) / 2
+                follow_left = branch_x + (branch['width'] - follow['width']) / 2
                 follow_top = ans_y + branch['answer_h'] + FOLLOW_UP_GAP_Y
+                follow_center_x = follow_left + follow['width'] / 2
                 follow_edge = {
                     'id': cnt.next('_e'),
                     'val': '',
                     'style': SECONDARY_EDGE_STYLE,
                     'src': a_cell,
                     'tgt': None,
+                    'points': [
+                        {'x': ans_center_x, 'y': follow_route_y},
+                        {'x': follow_center_x, 'y': follow_route_y},
+                    ],
                 }
                 edges.append(follow_edge)
                 follow_edge_idx = len(edges) - 1
@@ -427,7 +437,12 @@ def build_diagram(candidates, filename):
             })
             if e.get('tgt'):
                 el.set('target', e['tgt'])
-            el.append(ET.Element('mxGeometry', {'relative': '1', 'as': 'geometry'}))
+            geom = ET.Element('mxGeometry', {'relative': '1', 'as': 'geometry'})
+            if e.get('points'):
+                pts = ET.SubElement(geom, 'Array', {'as': 'points'})
+                for pt in e['points']:
+                    ET.SubElement(pts, 'mxPoint', {'x': str(pt['x']), 'y': str(pt['y'])})
+            el.append(geom)
 
         print(f'  [{TOPIC_LABELS.get(topic, topic)}] '
               f'{len(entries)} вопросов, {len(cells)} блоков, {len(edges)} связей')
