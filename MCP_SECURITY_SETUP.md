@@ -17,19 +17,19 @@ It exposes these tools:
 ## Local run
 
 ```bash
-/home/ser/projects/TWIN_AUDIT/.venv/bin/python scripts/mcp_security_server.py
+python3 scripts/mcp_security_server.py
 ```
 
 ## Global registration
 
-Register the proxy script in your MCP client as a stdio server. Example:
+Register the proxy script in your MCP client as a stdio server. Example (подставь свой `REPO_DIR`):
 
 ```json
 {
   "mcpServers": {
     "twin24-security-scan": {
-      "command": "/home/ser/projects/TWIN_AUDIT/.venv/bin/python",
-      "args": ["/home/ser/projects/TWIN_AUDIT/scripts/mcp_security_proxy.py"]
+      "command": "python3",
+      "args": ["/path/to/cloned/repo/scripts/mcp_security_proxy.py"]
     }
   }
 }
@@ -42,22 +42,23 @@ Default upstream is the local security server.
 
 ## Daemon mode
 
-Run a background snapshot writer:
+Run a background snapshot writer (из корня репозитория):
 
 ```bash
-/home/ser/projects/TWIN_AUDIT/.venv/bin/python /home/ser/projects/TWIN_AUDIT/scripts/mcp_security_daemon.py --interval 300
+python3 scripts/mcp_security_daemon.py --interval 300
 ```
 
 It writes the latest report to `~/.codex/twin24-security-snapshot.json` by default.
 
 ## systemd user setup
 
-Copy the unit files into `~/.config/systemd/user/` and enable the timer:
+Copy the unit files into `~/.config/systemd/user/`, поправь пути в `.service` файле, и enable:
 
 ```bash
 mkdir -p ~/.config/systemd/user
-cp /home/ser/projects/TWIN_AUDIT/systemd/twin24-security-daemon.service ~/.config/systemd/user/
-cp /home/ser/projects/TWIN_AUDIT/systemd/twin24-security-daemon.timer ~/.config/systemd/user/
+cp systemd/twin24-security-daemon.service ~/.config/systemd/user/
+cp systemd/twin24-security-daemon.timer ~/.config/systemd/user/
+# отредактируй пути в .service файле под свою директорию
 systemctl --user daemon-reload
 systemctl --user enable --now twin24-security-daemon.timer
 ```
