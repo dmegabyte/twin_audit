@@ -279,6 +279,11 @@ def extract_candidates(workflow_path):
         if not branches:
             continue
 
+        # Router node: нет intro/prompter, вопрос склеен из link.comment
+        # Генерируем осмысленный вопрос вместо конкатенации лейблов
+        if is_trivial(clean(get_intro(n, 300))) and is_trivial(clean(get_prompter(n))) and len(branches) >= 3:
+            question = "Уточните:"
+
         candidates.append({
             'question_id': nid,
             'question': question,

@@ -41,7 +41,7 @@
   },
   {
     "question_id": "5e4b0534-3105-4c9f-a5f1-e8d7000d337b",
-    "question": "Да, отменить / Отменить другой заказ / Восстановить отмененный заказ / Главное меню / Нет (***)",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Да, отменить",
@@ -126,7 +126,7 @@
         "type": "technical"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "0c309293-73ff-44f4-8282-001a6d0cbeed",
@@ -805,7 +805,7 @@
   },
   {
     "question_id": "74712452-ef94-40b6-bee9-a92206459e15",
-    "question": "Главное меню / Восстановить заказ / Возврат денег / я получил заказ",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Главное меню",
@@ -975,11 +975,11 @@
         "type": "scenario"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "72be425c-f4fe-455e-b874-7a444ad9bee8",
-    "question": "Главное меню / Отмена заказа / Оплата прошла",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Главное меню",
@@ -1070,11 +1070,11 @@
         "type": "scenario"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "b8465084-deb7-4784-9101-a08aa6b6a548",
-    "question": "Главное меню / Изменить заказ / Другой человек / Отменить заказ / Срок хранения",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Главное меню",
@@ -1187,11 +1187,11 @@
         "type": "scenario"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "f2622d9b-ad73-4ccd-8e49-d7915595ffbf",
-    "question": "Главное меню / Отменить заказ / Изменить заказ / Другой человек",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Главное меню",
@@ -1293,11 +1293,11 @@
         "type": "scenario"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "07273520-631d-4f35-9cb5-fa8d02d4cc22",
-    "question": "Заказ не получен / Проблема с качеством / Проблема с комплектацией / Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Заказ не получен",
@@ -1487,7 +1487,7 @@
         "type": "technical"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "6480afcd-606d-4e81-9516-32e7825e5961",
@@ -1556,7 +1556,7 @@
   },
   {
     "question_id": "5ea96a50-0f3f-48d9-9eaa-44cad128acda",
-    "question": "Все верно / Изменить номер карты / Изменить реквизиты",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Все верно",
@@ -1623,7 +1623,7 @@
         "type": "scenario"
       }
     ],
-    "topic": "profile"
+    "topic": "other"
   },
   {
     "question_id": "15e35e51-e87e-4af4-a1c7-29552d832888",
@@ -1668,7 +1668,7 @@
   },
   {
     "question_id": "7309f0e5-17ce-433c-b637-7bc0c443ef29",
-    "question": "Как получить карту / Как активировать / Не срабатывает скидка / Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Как получить карту",
@@ -1715,7 +1715,7 @@
         "type": "technical"
       }
     ],
-    "topic": "cards"
+    "topic": "other"
   },
   {
     "question_id": "1b138418-142a-4036-ac06-0bf4a32e40f6",
@@ -1839,7 +1839,7 @@
   },
   {
     "question_id": "108f0320-d206-427a-895a-488dc91c500d",
-    "question": "Изменить номер / Изменить почту / Отправить заявку",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Изменить номер",
@@ -1869,7 +1869,7 @@
         "type": "scenario"
       }
     ],
-    "topic": "profile"
+    "topic": "other"
   },
   {
     "question_id": "d434a1b1-03be-47cd-a5f2-b926a0d8419a",
@@ -1982,7 +1982,7 @@
   },
   {
     "question_id": "36b42bd3-3e10-474a-bec9-7ccb12b6f2bd",
-    "question": "Изменить номер / Изменить имя / Отправить заявку / Отменить",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Изменить номер",
@@ -2021,7 +2021,7 @@
         "type": "technical"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "4cc32dd7-e47d-4965-bf47-9ccb271acfff",
@@ -2050,7 +2050,7 @@
   },
   {
     "question_id": "81d06bc4-fcb2-4f07-a351-7e7248a147e8",
-    "question": "Номер телефона / Отменить",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Номер телефона",
@@ -2080,7 +2080,7 @@
         "type": "technical"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "514121de-a0ca-472d-b193-749ac4450bc1",
@@ -2243,7 +2243,7 @@
   },
   {
     "question_id": "a2dddc17-eea7-408a-b45c-cd856c9ddd3e",
-    "question": "Дополнить информацию / Добавить изображение / Передать заявку / Главное меню / Изображение (***)",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Дополнить информацию",
@@ -2347,7 +2347,7 @@
   },
   {
     "question_id": "bc988c74-186e-4e4e-984e-a5c736d8b36f",
-    "question": "Нет/Отказ / Да/Согласие / Другая почта",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Нет/Отказ",
@@ -2482,7 +2482,7 @@
         "type": "scenario"
       }
     ],
-    "topic": "profile"
+    "topic": "other"
   },
   {
     "question_id": "ca131efe-94a2-4cd8-bf5c-7f6bb3f6d786",
@@ -2759,7 +2759,7 @@
   },
   {
     "question_id": "9b322b33-87bf-4722-a80d-2756823a86c8",
-    "question": "Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "",
@@ -3247,7 +3247,7 @@
   },
   {
     "question_id": "ac1a177c-f8e9-430d-9cc7-b8ea4c88462c",
-    "question": "Число / Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Число",
@@ -3281,7 +3281,7 @@
   },
   {
     "question_id": "9aed7028-823c-4e12-aadb-afbdaadebe1e",
-    "question": "2 Завис статус заказа / 3 Получить чек/Посмотреть историю покупок / 19 Скидки/промоакции / 16 Нет оплаты при получении / 15 Изменить данные покупателя",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "2 Завис статус заказа",
@@ -3647,11 +3647,11 @@
         "type": "technical"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "f855206b-b5d7-4feb-b0e9-74b10f1fbb88",
-    "question": "Телефон / Да/Согласие / Email / Нет/Отказ / Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Телефон",
@@ -3730,7 +3730,7 @@
         "type": "technical"
       }
     ],
-    "topic": "profile"
+    "topic": "other"
   },
   {
     "question_id": "b4caeb1b-44c6-48a5-80a8-57026ad6125f",
@@ -3862,7 +3862,7 @@
   },
   {
     "question_id": "616af886-90cd-4c86-9329-b89534c6f913",
-    "question": "Статус заказа / Сотрудничество / Проблема с товаром / С авторизацией / \"Акции и Скидки\"",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Статус заказа",
@@ -4011,7 +4011,7 @@
         "type": "scenario"
       }
     ],
-    "topic": "orders"
+    "topic": "other"
   },
   {
     "question_id": "0cd12943-9578-4fcc-9bb7-11e3cfa702d8",
@@ -4207,7 +4207,7 @@
   },
   {
     "question_id": "8801b766-a2b3-4c5c-b423-5fb12d70b192",
-    "question": "Продлить сертификат / Другие вопросы по сертификату / Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "Продлить сертификат",
@@ -4326,7 +4326,7 @@
         "type": "technical"
       }
     ],
-    "topic": "cards"
+    "topic": "other"
   },
   {
     "question_id": "017cc35b-5bc5-4a0c-845c-e08ea35a46bd",
@@ -4380,7 +4380,7 @@
   },
   {
     "question_id": "f381a57e-cf04-404f-a35b-2e1ee9b2719c",
-    "question": "Главное меню",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "",
@@ -4780,7 +4780,7 @@
   },
   {
     "question_id": "dacd0e59-53ed-440e-b988-29d09c0ba927",
-    "question": "не привезли товар / срок годности/подделка / Пересорт / Повреждён / Подделка",
+    "question": "Уточните:",
     "branches": [
       {
         "condition": "не привезли товар",
@@ -4855,6 +4855,6 @@
         "type": "technical"
       }
     ],
-    "topic": "complaints"
+    "topic": "other"
   }
 ]
