@@ -1,5 +1,11 @@
 # Project Instructions
 
+## Session start
+
+Прочитай `.codex/mempalace.md` — там протокол сессии (запрос к NotebookLM для контекста предыдущих сессий).
+
+
+
 Use this repository as a handoff workspace for Twin24 workflow auditing and the local integrations it depends on.
 
 ## First actions on open
